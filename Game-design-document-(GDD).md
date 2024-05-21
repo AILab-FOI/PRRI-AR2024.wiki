@@ -1,36 +1,110 @@
-## 1. Igranje (Gameplay)
-**Zadužen:** Luka Balažinec
-- **Osnovne mehanike**: Detaljan opis osnovnih mehanika igre.
-- **Progresija**: Sustavi napredovanja kroz igru.
-- **Izazovi i nagrade**: Vrste izazova i nagrada za igrače.
-- **Sučelje i korisničko iskustvo**: Dizajn korisničkog sučelja i korisničko iskustvo.
+# CTRL+ESCAPE: BACK TO THE START
+- Datum: 21/5/2024
+- Inačica: v1.0
+- Članovi tima: Paula Narančić, Tea Radić, Maks Patafta, Karlo Jagar, Luka Balažinec, Leo Ćavar, Adam Vojak, Ivan Juras, Marko Kir, Miroslav Nemeth, Petar Filjak, Dominik Černjević, Fran Martinović
 
-## 2. Priča i Okružje (Story and Environment)
-**Zadužen:** Max Patafta
-- **Narativ**: Glavna priča igre.
-- **Postavke svijeta**: Opis svijeta u kojem se igra odvija.
-- **Likovi**: Opis glavnih i sporednih likova.
 
-## 3. Tehnički opis (Technical Description)
-**Zadužen:** Max Patafta
-- **Stroj igre**: Detalji o engine-u igre.
-- **Platforme**: Platforme na kojima će igra biti dostupna.
-- **Sustavski zahtjevi**: Preporučeni i minimalni sistemski zahtjevi.
 
-## 4. Marketing i Monetizacija (Marketing and Monetization)
-**Zadužena:** Paula Narančić
-- **Marketinška strategija**: Plan za promociju igre.
-- **Strategija monetizacije**: Načini monetizacije igre (npr. kupovine unutar igre, premium verzija).
+## <br> 1. SAŽETAK
+### 1.1. KONCEPT IGRE
+### 1.2. JEDINSTVENOST
+### 1.3. CILJNA PUBLIKA
 
-## 5. Vizuali (Visuals)
-**Zadužena:** Tea Radić
-- **Vizualni stil**: Opis cjelokupnog vizualnog stila igre.
-- **Dizajn likova**: Dizajn i koncept artovi likova.
-- **Dizajni okruženja**: Dizajn i koncept artovi različitih okruženja u igri.
 
-## 6. Plan razvoja (Development Plan)
-**Zadužen:** Karlo Jagar
-- **Ključne točke**: Glavne faze razvoja igre.
-- **Pregled proračuna**: Financijski plan i budžet projekta.
-- **Analiza rizika**: Identifikacija potencijalnih rizika i planovi za njihovo ublažavanje.
 
+## <br> 2. IGRANJE (Luka Balažinec)
+Ovaj dio dokumenta će se baviti svim funkcionalnostima povezanim sa igranjem unutar naše mobilne videoigre. Korisnici će se pridružiti i upravljati videoigrom preko svojeg mobilnog uređaja njezinim otvaranjem na internetskom pregledniku. Naša AR videoigra, tematski zasnovana na konceptu Escape Room-a donosi jedinstveno i uzbudljivo iskustvo za njezine igrače. Kombinacijom stvarnog okruženja i različitih virtualnih elemenata, igrači će biti suočeni sa brojem izazova i zagonetki. Ova kombinacija omogućuje igračima da dožive osjećaj fizičkog prisustva u digitalnom svijetu, što dodatno pojačava uvučenost u igru i zabavu. <br>
+
+Kroz interaktivnost korisnika, igrači će imati aktivnu ulogu u rješavanju zagonetki i izazova, potičući ih na sudjelovanje i angažman. Osim što će moći fizički manipulirati virtualnim objektima, korisnici će pomoću digitalnih objekata otključavati skrivene tragove ili otkrivati nove informacije. Ova interaktivnost dodatno povećava užitak i angažman igrača. Naglašavajući timski rad, istaknut ćemo mogućnost suradnje među igračima kako bi riješili složenije zagonetke, dodajući elemente socijalnog iskustva. Dinamična priroda igre osigurat će da se prilagodi ponašanju igrača i njihovom napretku, pružajući personalizirano iskustvo i uvijek izazovne situacije. Ovo osigurava da igra uvijek ostaje intrigantna i prilagođena individualnim potrebama svakog igrača. <br>
+
+Osim toga, bit će detaljno opisane osnovne mehanike igre koje će sadržavati opise ključnih mehanizama koji definiraju igranje. To će omogućiti igračima da bolje razumiju kako funkcionira igra i kako mogu maksimalno iskoristiti svoje vještine i sposobnosti. Ove mehanike, ovdje će se opisati načini interakcije s virtualnim objektima te rješavanje zagonetki. Detaljno opisivanje ovih mehanika omogućit će igračima da steknu potrebno razumijevanje za uspješno igranje te da se brže prilagode dinamici igre. Nadalje, prikazat će se progresija unutar igre gdje će se opisati kako igrači napreduju pomoću nivoa i priče. Ovaj aspekt pružit će igračima dublji uvid u razvoj radnje i omogućiti im da se još više užive u svijet igre. <br>
+
+Nakon toga, detaljno će se navesti sve vrste izazova i nagrada koje će se nalaziti unutar videoigre. Izazovi će biti raznovrsni, uključujući logičke zagonetke, fizičke izazove, traženje skrivenih predmeta te suradnju s drugim igračima. Nagrade unutar videoigre će biti znamenke finalne šifre za izlazak iz zaključane sobe unutar koje se oni nalaze. Detaljan pregled izazova i nagrada pomoći će igračima da stvore strategiju za uspješno savladavanje igre te ih motivirati da istraže sve mogućnosti koje igra nudi. Na kraju će biti vizualno prikazano i opisano sučelje naše videoigre i njezino korisničko iskustvo pomoću pregleda sheme upravljanja. Ovo će omogućiti igračima brzo razumijevanje sučelja i intuitivno upravljanje kroz igru.
+
+### 2.1. OSNOVNE MEHANIKE
+Cijeli projekt izrade AR videoigre se temelji na open-source biblioteci AR.js koja omogućuje jednostavnu integraciju AR funkcionalnosti u web aplikacije. Ova biblioteka koristi tehnologiju web preglednika i podržava širok spektar uređaja, uključujući mobilne telefone i računalne sustave. Jedna od ključnih značajki AR.js biblioteke je njezina jednostavnost korištenja, gdje se AR iskustava mogu kreirati koristeći samo HTML, CSS i JavaScript, bez potrebe za preuzimanjem dodatnih alata. AR.js podržava različite vrste sadržaja poput 3D modela, videozapisa, slika i teksta. Ova biblioteka također pruža podršku za praćenje pozicije i orijentacije uređaja koristeći senzore poput akcelerometra i žiroskopa. To korisnicima omogućuje da se kreću i istražuju AR prostor oko sebe. <br>
+
+Kako bi korisnici uopće mogli igrati videoigru kao preduvjet im je potreban mobilni uređaj, stabilna internetska veza i ispravna kamera. Kada se videoigra pokrene na internetskoj stranici ona će korisnika pitati za dopuštenje korištenja kamere. Kada on to potvrdi sučelje videoigre će se učitati sa ekranom koji snima scenu stražnje kamere na mobitelu igrača. Kako bi igrač komunicirao s našom videoigrom potrebni su nam markeri i uzorci. Oni omogućuju prepoznavanje i praćenje slika u stvarnom svijetu kako bi se postigla interaktivna proširena stvarnost. Markeri predstavljaju posebno dizajnirane obrasce koji se postavljaju u stvarnom okruženju u obliku isprintane slike na papiru i služe kao referentne točke za AR aplikaciju. Oni se stvaraju korištenjem različitih alata za dizajniranje markera koji se zatim spremaju u odabrani slikovni format poput PNG, JPEG i GIF. Svaki marker mora u paru imati i svoju datoteku uzorka. Ona se implementira u direktorij videoigre i koristi se za povezivanje i prepoznavanje markera kada se skeniraju pomoću kamere. Mi smo za svrhe našeg projekta koristili online alat AR.js Marker Training. Kada se markeri postave u stvarno okruženje, aplikacija može dinamički prikazati digitalni sadržaj na ekranu koji je povezan s tim markerima, poput 3D modela, animacija i teksta. Prednosti korištenja markera su pouzdanost, brzina, preciznost i stabilnost prepoznavanja čak i u lošim uvjetima osvjetljenja i pozadina. <br>
+
+Kako bi se igračima stvorio vizualni element nakon skeniranja markera potrebni su nam 3D modeli koji omogućuju prikazivanje digitalnog svijeta unutar stvarnog okruženja korisnika. Ovi modeli često predstavljaju objekte, likove ili scene koje se dinamički prikazuju na ekranu korisnikovog uređaja kada se koristi AR aplikacija. Za kreiranje i dorađivanje modela za svrhe našeg projekta koristili smo Blender. On je besplatan, open-source alat za 3D modeliranje, animaciju i renderiranje koji nudi razne mogućnosti za izradu detaljnih 3D modela. Kada se modeli stvore u Blenderu, mogu se jednostavno integrirati u projektni direktorij u formatu glTF. Ovi modeli se skeniranjem dinamički prikazuju na korisnikovom ekranu, stvarajući uzbudljiva i interaktivna AR iskustva. Pošto je tematika našeg projekta temeljena na retro futurizmu, modeli su bili odabrani i izrađeni s ciljem da prate konzistentnost igre. Modeli koji će se nalaziti unutar igre su slušalice, radio, kalkulator, laptop, skener, disketa igre, papiri, TV, računalo, terminal, telefon, zidni ekran i tipkovnica. 
+
+### 2.2. PROGRESIJA
+U AR Escape Room videoigri naziva "Ctrl+Escape: Back to the Start", igrači će biti uvučeni u napetu digitalnu avanturu gdje će se suočiti s intrigantnim zagonetkama koje će biti srž cjelokupnog iskustva. Videoigra će biti smještena u kompleksu Fakulteta organizacije i informatike (FOI). Priča započinje u sobi budućnosti, gdje igrači otkrivaju da su zarobljeni u virtualnom svijetu stvorenim genijalnom, ali ludom umjetnom inteligencijom. Ona je kroz upravljanje sigurnosnim sustavom odlučila preuzeti kontrolu i zatvoriti sve prisutne unutar jedne sobe. Grupa stručnjaka mora surađivati kako bi deaktivirala AI i oslobodila se iz sobe. Oni to moraju učiniti prije isteka vremena, nakon čega će AI preuzeti potpunu kontrolu. Njihov jedini izlaz je rješavanje tajne zagonetke koja će ih vratiti u stvarni svijet. Cilj igre je pronaći ključ koji će osloboditi igrače iz sobe u koju ih je zaključao AI. Igrači moraju surađivati i koristiti svoje jedinstvene vještine kako bi riješili zagonetke, pronašli tragove i deaktivirali AI sustav. Dok istražuju prostoriju, igrači će primijetiti različite predmete i uređaje koji bi mogli biti ključni za njihov bijeg. Možda će naići na zaključana vrata koja čekaju na pravo kombinaciju znamenki ili na kompjuterski terminal koji zahtijeva hakiranje kako bi se pristupilo skrivenim informacijama. Inženjer može biti od pomoći pri rastavljanju i ponovnom sastavljanju uređaja, dok bi programer mogao pronaći ranjivosti u AI kodu. U međuvremenu, kreativni um u timu može primijetiti uzorke i simbole koji su ključni za rješavanje zagonetki. Dok vrijeme istječe, napetost raste, a igrači moraju brzo misliti i djelovati kako bi izbjegli potpunu kontrolu nad sobom od strane ludog AI-a. Njihov opstanak ovisi o njihovoj sposobnosti da surađuju, budu promišljeni i odlučni u suočavanju sa sve izazovnijim preprekama. <br>
+
+Da izađu iz sobe moraju otključati vrata čija šifra se sastoji od 6 znamenaka. Kako bi dobili sve znamenke i izašli van moraju riješiti sve zagonetke koje se nalaze u sobi. U sobi se ukupno nalazi 12 markera koji su raspodijeljeni u 6 parova. Svaki par se sastoji od 2 povezana modela što znači da jedan vodi do drugog. Neke od zagonetka koje se mogu pronaći u sobi su logički i matematički zadaci, šablone za dešifriranje te zadaci koji zahtijevaju suradnju oba igrača. Neke zagonetke mogu biti trag same po sebi gdje se od igrača očekuje da nešto uoči ili zaključi. Markeri će biti postavljeni diljem cijele prostorije i neki će biti sakriveni unutar ili iza fizičkih objekata. Za rješavanje nekih zagonetki igrači će koristiti fizičke objekte koji su već prije postavljeni unutar prostorije. Rješavanjem zagonetke drugog modela u paru dobiva se jedna znamenka za završnu šifru. Kada se jedna zagonetka riješi povezani model će promijeniti izgled tako da igrači znaju da su prikupili određenu znamenku šifre. Parovi modela nisu povezani i igrači sami odabiru redoslijed rješavanja i tok igre. Nakon što prikupe sve znamenke moraju riješiti završnu zagonetku gdje moraju upisati brojeve i pretvoriti ih u završnu kodnu riječ za izlazak.
+
+### 2.3. IZAZOVI I NAGRADE
+### 2.4. SUČELJE I KORISNIČKO ISKUSTVO
+
+
+
+## <br> 3. PRIČA I OKRUŽJE (Maks Patafta)
+
+### 3.1. NARATIV
+### 3.2. POSTAVKE SVIJETA
+### 3.3. LIKOVI
+
+
+
+## <br> 4. VIZUALI (Tea Radić)
+
+### 4.1. VIZUALNI STIL
+### 4.2. DIZAJN LIKOVA
+### 4.3. DIZAJN OKRUŽJA
+
+
+
+## <br> 5. ZVUK I GLAZBA (Adam Vojak)
+
+### 5.1. ZVUČNI EFEKTI
+### 5.2. GLAZBA
+
+
+
+## <br> 6. TEHNIČKI OPIS (Maks Patafta)
+
+### 6.1. STROJ IGRE
+### 6.2. PLATFORME
+### 6.3. SUSTAVSKI ZAHTJEVI
+
+
+
+## <br> 7. PLAN RAZVOJA (Karlo Jagar)
+
+### 7.1. KLJUČNE TOČKE
+### 7.2. PREGLED PRORAČUNA
+### 7.3. ANALIZA RIZIKA
+
+
+
+## <br> 8. MARKETING I MONETIZACIJA (Paula Narančić)
+
+### 8.1. MARKETINŠKA STRATEGIJA
+### 8.2. STRATEGIJA MONETIZACIJE
+
+
+
+## <br> 9. DODACI
+
+### 9.1. REFERENCE
+
+### 9.2. IZVORI I LICENCE
+- "Keypad Door Lock" model (https://www.turbosquid.com/3d-models/cc0-keypad-door-lock-3d-model-2196082)
+- "Victorian Picture Frame" model (https://opengameart.org/content/victorian-picture-frame)
+- "Low Poly Old CRT TV" model (https://opengameart.org/content/low-poly-old-crt-tv)
+- "3D Dungeon Debris Paper" model (https://opengameart.org/content/3d-dungeon-debris-paper)
+- "Old Computer" model (https://opengameart.org/content/old-computer-0)
+- "Game Cartridge" model (https://opengameart.org/content/game-cartridge)
+- "Laptop" model (https://opengameart.org/content/laptop-0)
+- "Headphone" model (https://opengameart.org/content/headphone-0)
+- "Radio" model (https://opengameart.org/content/radio-0)
+- "Low Spec Retro Computer" model (https://opengameart.org/content/low-spec-retro-computer-zx-spectrum)
+- "Sci-Fi Hand Scanner" model (https://opengameart.org/content/sci-fi-hand-scanner)
+- "Old Terminal" model (https://opengameart.org/content/old-terminal)
+- "Inalambric Phone" model (https://opengameart.org/content/inalambric-phone)
+
+### 9.3. RJEČNIK
+- glTF - Graphics Library Transmission Format
+
+### 9.4. DNEVNIK PROMJENA
+- v1.0 - Kreirana struktura dokumenta i dodane licence za sve korištene modele unutar projekta. Napisani tekstovi za dijelove 2. Igranje, 2.1. Osnovne mehanike i 2.2. Progresija te dodani novi pojmovi u rječnik.
