@@ -55,7 +55,8 @@ Inspiracija dolazi iz retro videoigara i tehnologije 80-ih godina, uključujući
 ### 4.2. OPIS 3D MODELA
 **Model slušalica**:
 Over-ear slušalice, crne boje, s jastučićima za uši i trakom za glavu.
-Poveznica na model: https://opengameart.org/content/headphone-0 
+* **Zagonetka**: Skeniranjem markera vidi se model slušalica i dešifriranjem Morseovog koda dolazi se do sljedećeg traga.
+* **Poveznica na model**: https://opengameart.org/content/headphone-0 
 
 **Model radija**:
 Starinski radio s drvenom i metalnom vanjštinom i ručkom za nošenje. Ima veliki okrugli gumb za podešavanje frekvencije i mali ekran koji prikazuje binarni kod. Dizajn je klasičan, podsjeća na uređaje iz sredine 20. stoljeća.
