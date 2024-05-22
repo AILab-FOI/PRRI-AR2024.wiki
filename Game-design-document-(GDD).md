@@ -1,6 +1,6 @@
 # CTRL+ESCAPE: BACK TO THE START
 - Datum: 21/5/2024
-- Inačica: v1.0
+- Inačica: v1.1.
 - Članovi tima: Paula Narančić, Tea Radić, Maks Patafta, Karlo Jagar, Luka Balažinec, Leo Ćavar, Adam Vojak, Ivan Juras, Marko Kir, Miroslav Nemeth, Petar Filjak, Dominik Černjević, Fran Martinović
 
 
@@ -47,9 +47,36 @@ Da izađu iz sobe moraju otključati vrata čija šifra se sastoji od 6 znamenak
 
 
 ## <br> 4. VIZUALI (Tea Radić)
+Igra koristi retro futuristički stil s low-poly modelima. Dizajn je minimalistički, ali bogat detaljima koji podsjećaju na estetiku 80-ih godina s futurističkim elementima. 
+Inspiracija dolazi iz retro videoigara i tehnologije 80-ih godina, uključujući stare računalne terminale, CRT televizore, stara računala i slično. 
 
 ### 4.1. VIZUALNI STIL
-### 4.2. DIZAJN LIKOVA
+*Slušalice*: Dešifriranje Morseovog koda pomoću QR koda koji vodi do zvučnog zapisa.
+
+Radio: Pokvaren radio koji prikazuje binarni kod koji igrač mora dešifrirati.
+
+Kalkulator: Low-poly model kalkulatora koji igrač koristi za rješavanje matematičke zagonetke.
+
+Laptop: Model starog laptopa koji sadrži zaključanu datoteku s tragovima.
+
+Igraća Konzola: Konzola sa zaglavljenom disketom koju igrač mora otključati.
+
+Disketa: Disketa koja sadrži važnu informaciju za zagonetku.
+
+Papiri s Dijagramima: Stari papiri s dijagramima za spajanje televizora.
+
+Stari Televizor: CRT televizor s prikazom žica koje igrač mora spojiti.
+
+Staro Računalo: Računalo s kodovima koje igrači trebaju dešifrirati.
+
+Mobitel: Stari mobitel s tipkama za unos slova.
+
+Ekran s Emojijima: Ekran na kojem su prikazani Emojiji koje igrači moraju dešifrirati.
+
+Terminal za Otključavanje Vrata: Terminal koji igrači koriste za unos završnog koda.
+
+### 4.2. 3D MODELI
+
 ### 4.3. DIZAJN OKRUŽJA
 
 
