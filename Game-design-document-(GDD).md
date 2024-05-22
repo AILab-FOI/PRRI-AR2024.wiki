@@ -151,3 +151,4 @@ Igra se odvija u dvorani (učionici) na fakultetu. Markeri su postavljeni po cij
 
 ### 9.4. DNEVNIK PROMJENA
 - v1.0 - Kreirana struktura dokumenta i dodane licence za sve korištene modele unutar projekta. Napisani tekstovi za dijelove 2. Igranje, 2.1. Osnovne mehanike i 2.2. Progresija te dodani novi pojmovi u rječnik.
+- v1.1 - Opisani vizuali igre
