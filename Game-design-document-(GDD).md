@@ -53,19 +53,19 @@ Igra koristi retro futuristički stil s low-poly modelima. Dizajn je minimalisti
 Inspiracija dolazi iz retro videoigara i tehnologije 80-ih godina, uključujući stare računalne terminale, CRT televizore, stara računala i slično. Kombinacija ovih elemenata s futurističkim detaljima stvara jedinstvenu atmosferu igre.
 
 ### 4.2. OPIS 3D MODELA
-**Model slušalica**
+**Model slušalica**:
 Over-ear slušalice, crne boje, s jastučićima za uši i trakom za glavu.
 Poveznica na model: https://opengameart.org/content/headphone-0 
 
-**Model radija**
+**Model radija**:
 Starinski radio s drvenom i metalnom vanjštinom i ručkom za nošenje. Ima veliki okrugli gumb za podešavanje frekvencije i mali ekran koji prikazuje binarni kod. Dizajn je klasičan, podsjeća na uređaje iz sredine 20. stoljeća.
 Poveznica na model: https://opengameart.org/content/radio-0 
 
-**Kalkulator**
+**Kalkulator**:
 Stari kalkulator crne boje s velikim tipkama i jednostavnim LED ekranom.
 Poveznica na model: https://opengameart.org/content/low-spec-retro-computer-zx-spectrum 
 
-**Laptop**
+**Laptop**:
 Stariji model prijenosnog računala crne boje s debljim kućištem. Ima mali ekran s debelim okvirom, klasičnu tipkovnicu s većim, razmaknutim tipkama i touchpad s dvije tipke.
 Poveznica na model: https://opengameart.org/content/laptop-0 
 
@@ -84,13 +84,13 @@ Poveznica na model: https://opengameart.org/content/low-poly-old-crt-tv
 Poveznice na modele: https://opengameart.org/content/old-computer-0
 https://opengameart.org/content/old-terminal
 
-Mobitel: Model mobitela s dizajna karakterističnog za mobitele iz ranih 2000-ih. Ima mali ekran i tipkovnicu. 
+**Mobitel**: Model mobitela s dizajna karakterističnog za mobitele iz ranih 2000-ih. Ima mali ekran i tipkovnicu. 
 Poveznica na model: https://opengameart.org/content/old-phone
 
-Ekran s Emojijima: Ekran na kojem su prikazani Emojiji koje igrači moraju dešifrirati.
+**Ekran s Emojijima**: Ekran na kojem su prikazani Emojiji koje igrači moraju dešifrirati.
 Poveznica na model: https://opengameart.org/content/victorian-picture-frame
 
-Terminal za otključavanje vrata: Model ima tipkovnicu za unos šifre, tipičnu za sigurnosne sustave. Pravokutnog je oblika, s 12 velikih, kvadratnih tipki raspoređenih u tri reda po četiri tipke. Tipke su bijele boje, s crnim brojevima i simbolima. Iznad tipkovnice nalaze se dva okrugla indikatora, jedan zeleni i jedan crveni, koji signaliziraju status sustava.
+**Terminal za otključavanje vrata**: Model ima tipkovnicu za unos šifre, tipičnu za sigurnosne sustave. Pravokutnog je oblika, s 12 velikih, kvadratnih tipki raspoređenih u tri reda po četiri tipke. Tipke su bijele boje, s crnim brojevima i simbolima. Iznad tipkovnice nalaze se dva okrugla indikatora, jedan zeleni i jedan crveni, koji signaliziraju status sustava.
 Poveznica na model: https://www.turbosquid.com/3d-models/cc0-keypad-door-lock-3d-model-2196082
 
 ### 4.3. DIZAJN OKRUŽJA
