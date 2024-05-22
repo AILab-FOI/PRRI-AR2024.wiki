@@ -53,7 +53,7 @@ Igra koristi retro futuristički stil s low-poly modelima. Dizajn je minimalisti
 Inspiracija dolazi iz retro videoigara i tehnologije 80-ih godina, uključujući stare računalne terminale, CRT televizore, stara računala i slično. Kombinacija ovih elemenata s futurističkim detaljima stvara jedinstvenu atmosferu igre.
 
 ### 4.2. OPIS 3D MODELA
-**Model slušalica**:
+**Model slušalica**:<br/>
 Over-ear slušalice, crne boje, s jastučićima za uši i trakom za glavu.
 * **Zagonetka**: Skeniranjem markera vidi se model slušalica i dešifriranjem Morseovog koda dolazi se do sljedećeg traga.
 * **Poveznica na model**: https://opengameart.org/content/headphone-0 
