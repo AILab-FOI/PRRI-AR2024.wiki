@@ -51,7 +51,7 @@ Igra koristi retro futuristički stil s low-poly modelima. Dizajn je minimalisti
 Inspiracija dolazi iz retro videoigara i tehnologije 80-ih godina, uključujući stare računalne terminale, CRT televizore, stara računala i slično. 
 
 ### 4.1. VIZUALNI STIL
-*Slušalice*: Dešifriranje Morseovog koda pomoću QR koda koji vodi do zvučnog zapisa.
+**Slušalice**: Dešifriranje Morseovog koda pomoću QR koda koji vodi do zvučnog zapisa.
 
 Radio: Pokvaren radio koji prikazuje binarni kod koji igrač mora dešifrirati.
 
