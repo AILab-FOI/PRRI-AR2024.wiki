@@ -58,41 +58,59 @@ Over-ear slušalice, crne boje, s jastučićima za uši i trakom za glavu.
 * **Zagonetka**: Skeniranjem markera vidi se model slušalica i dešifriranjem Morseovog koda dolazi se do sljedećeg traga.
 * **Poveznica na model**: https://opengameart.org/content/headphone-0 
 
-**Model radija**:
+**Model radija**:<br/>
 Starinski radio s drvenom i metalnom vanjštinom i ručkom za nošenje. Ima veliki okrugli gumb za podešavanje frekvencije i mali ekran koji prikazuje binarni kod. Dizajn je klasičan, podsjeća na uređaje iz sredine 20. stoljeća.
-Poveznica na model: https://opengameart.org/content/radio-0 
+* **Zagonetka**: Skeniranjem markera vidi se model radija i dešifrira se binarni kod pomoću ASCII tablice.
+* **Poveznica na model**: https://opengameart.org/content/radio-0 
 
-**Kalkulator**:
+**Kalkulator**:<br/>
 Stari kalkulator crne boje s velikim tipkama i jednostavnim LED ekranom.
-Poveznica na model: https://opengameart.org/content/low-spec-retro-computer-zx-spectrum 
+* **Zagonetka**: Skeniranjem markera vidi se model kalkulatora i rješava se matematička zagonetka.
+* **Poveznica na model**: https://opengameart.org/content/low-spec-retro-computer-zx-spectrum 
 
-**Laptop**:
+**Laptop**:<br/>
 Stariji model prijenosnog računala crne boje s debljim kućištem. Ima mali ekran s debelim okvirom, klasičnu tipkovnicu s većim, razmaknutim tipkama i touchpad s dvije tipke.
-Poveznica na model: https://opengameart.org/content/laptop-0 
+* **Zagonetka**: Skeniranjem markera vidi se model laptopa i pronalazi se zaključana datoteka te rješava Sudoku zagonetka.
+* **Poveznica na model**: https://opengameart.org/content/laptop-0 
 
-**Igraća konzola**: 
+**Igraća konzola**: <br/>
 
-**Disketa**: Klasična disketa sive boje s naljepnicom poznate videoigre Grand Theft Auto V. Dizajn je jednostavan i tipičan za računalne diskete iz kasnih 1980-ih i ranih 1990-ih.
-Poveznica na model: https://opengameart.org/content/game-cartridge
+**Disketa**: <br/>
+Klasična disketa sive boje s naljepnicom poznate videoigre Grand Theft Auto V. Dizajn je jednostavan i tipičan za računalne diskete iz kasnih 1980-ih i ranih 1990-ih.
+* **Zagonetka**: Detaljnim proučavanjem modela diskete zaključuje se koja je riječ povezana s videoigrom i omotom.
+* **Poveznica na model**: https://opengameart.org/content/game-cartridge
 
-**Papiri s dijagramima**: Stari, požutjeli papiri s dijagramima za spajanje televizora.
-Poveznica na model: https://opengameart.org/content/3d-dungeon-debris-paper
+**Papiri s dijagramima**: <br/>
+Stari, požutjeli papiri s dijagramima za spajanje televizora.
+* **Zagonetka**: Prate se dijagrami spajanja žica kako bi se riješila zagonetka.
+* **Poveznica na model**: https://opengameart.org/content/3d-dungeon-debris-paper
 
-**Stari televizor**: CRT televizor s debelim kućištem ugrađen u drveni ormar. Dizajn podsjeća na kućanske aparate iz sredine 20. stoljeća.
-Poveznica na model: https://opengameart.org/content/low-poly-old-crt-tv 
+**Stari televizor**: <br/>
+CRT televizor s debelim kućištem ugrađen u drveni ormar. Dizajn podsjeća na kućanske aparate iz sredine 20. stoljeća.
+* **Zagonetka**: Koriste se upute s papira za spajanje žica na modelu starog televizora.
+* **Poveznica na model**: https://opengameart.org/content/low-poly-old-crt-tv 
 
-**Stara računala**: Dva modela starih računala tipična za razdoblja iz kasnih 1980-ih i ranih 1990-ih. Monitori su veliki i teški s debelim okvirima.
-Poveznice na modele: https://opengameart.org/content/old-computer-0
+**Stara računala**: <br/>
+Dva modela starih računala tipična za razdoblja iz kasnih 1980-ih i ranih 1990-ih. Monitori su veliki i teški s debelim okvirima.
+* **Zagonetka**: Povezuju se dva modela računala i koriste se šablone za dešifriranje kodova.
+* **Poveznice na modele**: <br/>
+https://opengameart.org/content/old-computer-0<br/>
 https://opengameart.org/content/old-terminal
 
-**Mobitel**: Model mobitela s dizajna karakterističnog za mobitele iz ranih 2000-ih. Ima mali ekran i tipkovnicu. 
-Poveznica na model: https://opengameart.org/content/old-phone
+**Mobitel**: <br/>
+Model mobitela s dizajna karakterističnog za mobitele iz ranih 2000-ih. Ima mali ekran i tipkovnicu. 
+* **Zagonetka**: Dešifrira se niz brojeva pomoću rasporeda tipki na starom mobitelu.
+* **Poveznica na model**: https://opengameart.org/content/old-phone
 
-**Ekran s Emojijima**: Ekran na kojem su prikazani Emojiji koje igrači moraju dešifrirati.
-Poveznica na model: https://opengameart.org/content/victorian-picture-frame
+**Ekran s Emojijima**: <br/>
+Ekran na kojem su prikazani Emojiji koje igrači moraju dešifrirati.
+* **Zagonetka**: Dešifriraju se Emojiji za dobivanje zadnje znamenke šifre.
+* **Poveznica na model**: https://opengameart.org/content/victorian-picture-frame
 
-**Terminal za otključavanje vrata**: Model ima tipkovnicu za unos šifre, tipičnu za sigurnosne sustave. Pravokutnog je oblika, s 12 velikih, kvadratnih tipki raspoređenih u tri reda po četiri tipke. Tipke su bijele boje, s crnim brojevima i simbolima. Iznad tipkovnice nalaze se dva okrugla indikatora, jedan zeleni i jedan crveni, koji signaliziraju status sustava.
-Poveznica na model: https://www.turbosquid.com/3d-models/cc0-keypad-door-lock-3d-model-2196082
+**Terminal za otključavanje vrata**: <br/>
+Model ima tipkovnicu za unos šifre, tipičnu za sigurnosne sustave. Pravokutnog je oblika, s 12 velikih, kvadratnih tipki raspoređenih u tri reda po četiri tipke. Tipke su bijele boje, s crnim brojevima i simbolima. Iznad tipkovnice nalaze se dva okrugla indikatora, jedan zeleni i jedan crveni, koji signaliziraju status sustava.
+* **Zagonetka**: Skeniranjem markera na vratima koristi se model terminala za otključavanje vrata pomoću kodne riječi.
+* **Poveznica na model**: https://www.turbosquid.com/3d-models/cc0-keypad-door-lock-3d-model-2196082
 
 ### 4.3. DIZAJN OKRUŽJA
 Igra se odvija u dvorani (učionici) na fakultetu. Markeri su postavljeni po cijeloj dvorani, na stolovima, zidovima. Neki modeli su skriveni ispod stolova, stolica te na drugim mjestima.
