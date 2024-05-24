@@ -1,5 +1,5 @@
 # CTRL+ESCAPE: BACK TO THE START
-- Datum: 21/5/2024
+- Datum: 22/5/2024
 - Inačica: v1.1.
 - Članovi tima: Paula Narančić, Tea Radić, Maks Patafta, Karlo Jagar, Luka Balažinec, Leo Ćavar, Adam Vojak, Ivan Juras, Marko Kir, Miroslav Nemeth, Petar Filjak, Dominik Černjević, Fran Martinović
 
@@ -169,5 +169,5 @@ Igra se odvija u dvorani (učionici) na fakultetu. Markeri su postavljeni po cij
 - glTF - Graphics Library Transmission Format
 
 ### 9.4. DNEVNIK PROMJENA
-- v1.0 - Kreirana struktura dokumenta i dodane licence za sve korištene modele unutar projekta. Napisani tekstovi za dijelove 2. Igranje, 2.1. Osnovne mehanike i 2.2. Progresija te dodani novi pojmovi u rječnik.
-- v1.1 - Opisani vizuali igre.
+- v1.0 (21.5.2024) - Kreirana struktura dokumenta i dodane licence za sve korištene modele unutar projekta. Napisani tekstovi za dijelove 2. Igranje, 2.1. Osnovne mehanike i 2.2. Progresija te dodani novi pojmovi u rječnik.
+- v1.1 (22.5.2024) - Opisani vizuali igre.
