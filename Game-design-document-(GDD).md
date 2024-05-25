@@ -121,7 +121,7 @@ Prvi igrač skenira marker nakon čega mu se pojavljuje model mobitela. Na istom
   <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/344b5897-63fe-4857-b9ac-f4cdbfe411ac" height="150">
 </p> <br>
 
-Drugi igrač pronalazi drugi dio zagonetke i skenira marker gdje mu se prikazuje model ekrana na zidu. Na ekranu se nalazi niz Emoji-a. Na papiru ispod markera nalaze se upute za dešifriranje ovog koda. Nakon što se oduzmu brojevi koji se dobe rješavanjem zagonetke dobiva se znamenka koja se treba podijeliti sa 3 kako bi se dobila zadnja znamenka šifre.
+Drugi igrač pronalazi drugi dio zagonetke i skenira marker gdje mu se prikazuje model ekrana na zidu. Na ekranu se nalazi niz Emoji-a. Na papiru ispod markera nalaze se upute za dešifriranje ovog koda. Nakon što se oduzmu brojevi koji se dobe rješavanjem zagonetke dobiva se znamenka koja se treba oduzeti sa brojem 7 kako bi se dobila zadnja znamenka šifre.
 
 <p align="center">
   <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/9984ff58-bf43-4d05-886f-c8ed7ddb21be" height="250">
