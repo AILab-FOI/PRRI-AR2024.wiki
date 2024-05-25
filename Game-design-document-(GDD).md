@@ -1,6 +1,6 @@
 # CTRL+ESCAPE: BACK TO THE START
-- Datum: 22/5/2024
-- Inačica: v1.2
+- Datum: 25.5.2024
+- Inačica: v1.3
 - Članovi tima: Paula Narančić, Tea Radić, Maks Patafta, Karlo Jagar, Luka Balažinec, Leo Ćavar, Adam Vojak, Ivan Juras, Marko Kir, Miroslav Nemeth, Petar Filjak, Dominik Černjević, Fran Martinović
 
 
@@ -34,6 +34,108 @@ U AR Escape Room videoigri naziva "Ctrl+Escape: Back to the Start", igrači će 
 Da izađu iz sobe moraju otključati vrata čija šifra se sastoji od 6 znamenaka. Kako bi dobili sve znamenke i izašli van moraju riješiti sve zagonetke koje se nalaze u sobi. U sobi se ukupno nalazi 12 markera koji su raspodijeljeni u 6 parova. Svaki par se sastoji od 2 povezana modela što znači da jedan vodi do drugog. Neke od zagonetka koje se mogu pronaći u sobi su logički i matematički zadaci, šablone za dešifriranje te zadaci koji zahtijevaju suradnju oba igrača. Neke zagonetke mogu biti trag same po sebi gdje se od igrača očekuje da nešto uoči ili zaključi. Markeri će biti postavljeni diljem cijele prostorije i neki će biti sakriveni unutar ili iza fizičkih objekata. Za rješavanje nekih zagonetki igrači će koristiti fizičke objekte koji su već prije postavljeni unutar prostorije. Rješavanjem zagonetke drugog modela u paru dobiva se jedna znamenka za završnu šifru. Kada se jedna zagonetka riješi povezani model će promijeniti izgled tako da igrači znaju da su prikupili određenu znamenku šifre. Parovi modela nisu povezani i igrači sami odabiru redoslijed rješavanja i tok igre. Nakon što prikupe sve znamenke moraju riješiti završnu zagonetku gdje moraju upisati brojeve i pretvoriti ih u završnu kodnu riječ za izlazak.
 
 ### 2.3. IZAZOVI I NAGRADE
+
+#### 1. Zagonetka
+Prvi igrač skeniranjem markera vidi model slušalica i mora dešifrirati Morseov kod kako bi došao do sljedećeg traga. Igrač će ispod tog markera pronaći šablonu za rješavanje Morseovog koda i QR kod koji će, kada je skeniran, igrača usmjeriti na stranicu koja će mu preko zvučnika na mobitelu projicirati Morseov kod. Zvuk Morseovog koda ćemo sami snimiti tako da igraču daje slova koja mora spojiti u riječ koja ga vodi do mjesta sljedećeg markera u paru.
+
+<p align="center">
+  <img src="https://opengameart.org/sites/default/files/styles/medium/public/Headphone__Preview_01_0.png" height="250">
+  <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/974bb159-e86a-4dc2-b098-aa8111149129" height="250">
+</p>
+
+Drugi igrač skeniranjem markera vidi model radija i uočava da je on pokvaren i da se na njegovom malom ekranu prikazuje binarni kod. Ispod markera će se nalaziti binarni kod i ASCII tablica za pretvaranje koda u slova. Igrač najprije pretvara binarni zapis u slova. Kada igrač dobi sva slova mora ih presložiti da dobi smislenu riječ koja se odnosi na jednu znamenku šifre.
+
+<p align="center">
+  <img src="https://opengameart.org/sites/default/files/styles/medium/public/preview_hires.png" height="250">
+  <img src="https://i.pinimg.com/originals/d0/bd/a1/d0bda14eabd91540753f8ac1068812ab.jpg" height="250">
+</p> <br>
+
+#### 2. Zagonetka
+Prvi igrač skeniranjem markera vidi model kalkulatora i ispod njega na papiru vidi matematičku zagonetku. Matematička zagonetka se sastoji od četiri nepoznanice koje igrač mora zamijeniti s brojevima koristeći matematičke operacije. Kada igrač dobi rješenja za sva slova unutar zagonetke uočit će da se ispod nje nalazi slika te mora zaključiti da se spajanjem svih rješenja dobiva lozinka koja otključava nešto u sobi. 
+
+<p align="center">
+  <img src="https://opengameart.org/sites/default/files/styles/medium/public/preview_zx_spectrum.png" height="250">
+  <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/d9074446-37ec-40c4-bd18-6982856fefa3" height="250">
+</p>
+<p align="center">
+  <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/5c532c04-737d-40b7-b16e-e9b3b77de70f" height="100">
+</p>
+
+Drugi igrač mora doći do laptopa i pronaći zaključanu datoteku te upisati šifru. U datoteci će pisati pozicija sljedećeg traga. Kada igrači dođu do sljedećeg traga i pronađu papir ponovo će skenirati marker na njemu. Ovdje će se opet pojaviti model laptopa i ispod njega će se na papiru nalaziti Sudoku zagonetka. U zagonetki će se na određenoj poziciji nalaziti simbol. Kada igrač ispuni cijelu zagonetku s brojevima onda će morati pročitati broj na toj poziciji koji je zapravo dio završne šifre.
+
+<p align="center">
+  <img src="https://opengameart.org/sites/default/files/styles/medium/public/laptop3D.png" height="250">
+  <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/3c04f2e4-cb49-4c90-aa19-8254bf8de595" height="250">
+</p> <br>
+
+#### 3. ZAGONETKA
+Kada prvi igrač skenira marker prikazuje mu se igrača konzola u kojoj je zaglavljena disketa. Igrač mora pronaći šifru s kojom može izvaditi disketu van. Zagonetka za šifru je napisana čudnim pismom kojeg igrač treba dešifrirati. Igrač ovdje treba zaključiti da pismo može pročitati iz drugačijeg kuta i da tekst treba poslikati pomoću kamere na mobitelu. Kada sliku ponovno otvori i pogleda iz određenog kuta mobitela otkriti će poziciju sljedećeg traga.
+
+<p align="center">
+  <img src="https://opengameart.org/sites/default/files/styles/medium/public/hand_scanner_open.png" height="250">
+  <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/756fb0b2-d4c9-4600-ac09-7c7825e75258" height="250">
+</p> <br>
+
+Drugi igrač dolazi do sljedećeg markera i otkriva lozinku. Kada ju on unese u konzolu, disketa će se izbaciti van. Kada skenira marker koji se nalazi na papiru pokazuje mu se model diskete. Detaljnim proučavanjem diskete uočava da je riječ o poznatoj videoigri. Mora zaključiti da nešto povezano s videoigrom i njezinim omotom daje jednu od znamenki završne šifre.
+
+<p align="center">
+  <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/546089c6-d077-411a-a58e-4e5ee01eb155" height="250">
+</p> <br>
+
+#### 4. Zagonetka
+Kada prvi igrač skenira marker pojavljuje se model starih papira na kojima su prikazani dijagrami spajanja televizora. Igrači zaključuju da jedan od njih mora ostati kod uputa dok drugi mora doći do fizičkog televizora koji se nalazi na drugom kraju sobe jer se tamo vrlo vjerojatno nalazi drugi marker.
+
+<p align="center">
+  <img src="https://opengameart.org/sites/default/files/styles/medium/public/preview_image_001_4.png" height="250">
+  <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/21044b86-0497-4bef-b27b-34b96c8fbd14" height="250">
+</p> <br>
+
+Drugi igrač dolazi do drugog kraja sobe i skenira marker na kojemu se nalazi model starog televizora. Na istom papiru se nalazi slika sa setom spojenih žica. Nakon što prvi igrač drugome dobro pročita sve upute i drugi igrač dobro odreže sve žice ostat će samo jedna. Ispod slike će pisati da je jedna od znamenka završne šifre jednaka broju slova od boje žice koja je ostala zadnja na sklopu. 
+
+<p align="center">
+  <img src="https://opengameart.org/sites/default/files/styles/medium/public/ekran_goruntusu_63.png" height="250">
+  <img src="https://steamuserimages-a.akamaihd.net/ugc/402304910894343195/9C3A06845BB0DFBD6932224C3162E16A4B3316B0/" height="250">
+</p> <br>
+
+#### 5. Zagonetka
+Prvi igrač skenira marker i pred njim se pojavljuje model starog računala. Isto tako uočava simbol za spajanje žica. Osim simbola, na papiru se još nalazi šablona za dešifriranje koda i riječ koja je napisana u kodu drugačijem od onog koji se nalazi na šabloni. Igrač zaključuje da se negdje drugdje mora nalazi šablona za rješavanje njegovog koda. Drugi igrač šetanjem po sobi uočava da se na još jednome papiru ponavlja isti simbol. Kada on skenira marker na tom papiru pojavljuje se model drugog starog računala i igrači zaključuju da se računala trebaju povezati kako bi se dobilo rješenje. Drugi igrač na svome papiru vidi šablonu za rješavanje koda prvog papira, ali isto tako vidi riječ koju ne može dešifrirati bez pomoći prvog igrača. Igrači si međusobno moraju čitati znakove kako bi dobili set slova. Rješenja zagonetki su dvije riječi od kojih svaka simbolizira jednu brojku. Na dnu papira piše rečenica „Podijeli veći s manjim“. Igrači zaključuju da trebaju podijeliti brojeve i tako dobivaju još jednu znamenku završne šifre.
+
+<p align="center">
+  <img src="https://opengameart.org/sites/default/files/styles/medium/public/old_computer_0.png" height="250">
+  <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/0a6e1ff9-f6e4-47b2-a603-97eb52a57efb" height="250">
+</p> <br>
+<p align="center">
+  <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/46128e76-896d-4f88-ad16-055b3dbfdc27" height="250">
+  <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/351ac9e4-6eee-4591-a5e5-67351b280d31" height="250">
+  <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/cd28d785-a6f5-4844-a2aa-6233d2221243" height="250">
+</p> <br>
+
+#### 6. Zagonetka
+Prvi igrač skenira marker nakon čega mu se pojavljuje model mobitela. Na istom papiru se nalazi niz brojeva koji simboliziraju način unosa slova na starom tipu mobitela na tipke. Igrači se moraju prisjetiti rasporeda tipki na tipkovnici i slova na pojedinoj tipki kako bi dešifrirali ovaj trag. Točnim rješavanjem će dobiti informaciju o tome gdje se nalazi sljedeći dio zagonetke.
+
+<p align="center">
+  <img src="https://opengameart.org/sites/default/files/styles/medium/public/3_118.png" height="250">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Telephone-keypad2.svg/1200px-Telephone-keypad2.svg.png" height="250">
+</p> <br>
+<p align="center">
+  <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/344b5897-63fe-4857-b9ac-f4cdbfe411ac" height="150">
+</p> <br>
+
+Drugi igrač pronalazi drugi dio zagonetke i skenira marker gdje mu se prikazuje model ekrana na zidu. Na ekranu se nalazi niz Emoji-a. Na papiru ispod markera nalaze se upute za dešifriranje ovog koda. Nakon što se oduzmu brojevi koji se dobe rješavanjem zagonetke dobiva se znamenka koja se treba podijeliti sa 3 kako bi se dobila zadnja znamenka šifre.
+
+<p align="center">
+  <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/9984ff58-bf43-4d05-886f-c8ed7ddb21be" height="250">
+  <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/161c45ee-728b-4ae3-ac91-cfd734a06fc6" height="250">
+</p> <br>
+
+#### Završna zagonetka
+Kako bi igrači izašli iz sobe moraju skenirati marker koji se nalazi na vratima. Kada skeniraju marker pojavljuje se model terminala za otključavanje vrata. Na papiru na kojemu se nalazi marker također se nalaze i upute za dešifriranje brojeva. Kada skupe sve znamenke koje su otkrili i dešifriraju ih dobivaju niz krivo raspoređenih slova. Oni zatim ta slova moraju posložiti tako da ona daju jednu smislenu riječ. Kada točnu riječ upišu u mobitel dobit će obavijest da su se vrata otključala i mogu slobodno izaći iz prostorije. Dobivanjem kodne riječi završava igra „Ctrl+Escape: Back to the Start“.
+
+<p align="center">
+  <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/ea8bc24c-6302-404b-93d0-3f6225453ebc" height="250">
+  <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/f8e05209-7586-442d-ae31-c717c0f47f83" height="250">
+</p> <br>
+
 ### 2.4. SUČELJE I KORISNIČKO ISKUSTVO
 
 
@@ -193,3 +295,4 @@ Igra se odvija u dvorani (učionici) na fakultetu. Markeri su postavljeni po cij
 - v1.0 (21.5.2024) - Kreirana struktura dokumenta i dodane licence za sve korištene modele unutar projekta. Napisani tekstovi za dijelove 2. Igranje, 2.1. Osnovne mehanike i 2.2. Progresija te dodani novi pojmovi u rječnik.
 - v1.1 (22.5.2024) - Opisani vizuali igre.
 - v1.2 (24.5.2024) - Opisan narativ igre.
+- v1.3 (25.5.2024) - Opisani izazovi i nagrade unutar igre.
