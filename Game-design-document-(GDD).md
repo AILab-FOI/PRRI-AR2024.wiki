@@ -133,7 +133,7 @@ Kako bi igrači izašli iz sobe moraju skenirati marker koji se nalazi na vratim
 
 <p align="center">
   <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/ea8bc24c-6302-404b-93d0-3f6225453ebc" height="250">
-  <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/f8e05209-7586-442d-ae31-c717c0f47f83" height="250">
+  <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/59cbe3be-29d9-4ac0-90ba-32371d39672a" height="250">
 </p> <br>
 
 ### 2.4. SUČELJE I KORISNIČKO ISKUSTVO
