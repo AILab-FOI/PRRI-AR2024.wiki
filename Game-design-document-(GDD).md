@@ -1,5 +1,5 @@
 # CTRL+ESCAPE: BACK TO THE START
-- Inačica: v1.4
+- Inačica: v1.5
 - Članovi tima: Paula Narančić, Tea Radić, Maks Patafta, Karlo Jagar, Luka Balažinec, Leo Ćavar, Adam Vojak, Ivan Juras, Marko Kir, Miroslav Nemeth, Petar Filjak, Dominik Černjević, Fran Martinović
 
 
@@ -384,3 +384,4 @@ Kombinacija ovih monetizacijskih strategija omogućit će nam da ostvarimo priho
 - v1.2 (24.5.2024) - Opisan narativ igre.
 - v1.3 (25.5.2024) - Opisani izazovi i nagrade unutar igre.
 - v1.4 (26.5.2024) - Opisani marketing i monetizacija te dodana rješenja za sve zagonetke.
+- v1.5 (27.5.2024) - Opisane postavka svijeta igre te likovi i njihove uloge u igri. Nabrojani strojevi igre korišteni za razvoj, platforme na kojima će igra biti objavljena i sustavski zahtjevi za igru
