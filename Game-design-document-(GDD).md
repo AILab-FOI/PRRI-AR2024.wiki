@@ -197,6 +197,9 @@ Stariji model prijenosnog računala crne boje s debljim kućištem. Ima mali ekr
 * **Poveznica na model**: https://opengameart.org/content/laptop-0 
 
 **Igraća konzola**: <br/>
+Igraća konzola je mala i modernog izgleda, s tamnosivim kućištem. Ima ekran na dodir, tipke ispod ekrana, i utor za diskete.
+* **Zagonetka**: Skeniranjem markera, prikazuje se model igraće konzole s zaglavljenom disketom. Dešifriranjem teksta napisanog čudnim pismom koristeći kameru mobitela i gledanjem teksta iz određenog kuta, dolazi se do lozinke.
+* **Poveznica na model**: https://opengameart.org/content/sci-fi-hand-scanner 
 
 **Disketa**: <br/>
 Klasična disketa sive boje s naljepnicom poznate videoigre Grand Theft Auto V. Dizajn je jednostavan i tipičan za računalne diskete iz kasnih 1980-ih i ranih 1990-ih.
