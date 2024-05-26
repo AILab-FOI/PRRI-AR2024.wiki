@@ -286,6 +286,13 @@ Igra se odvija u dvorani (učionici) na fakultetu. Markeri su postavljeni po cij
 ## <br> 6. TEHNIČKI OPIS (Maks Patafta)
 
 ### 6.1. STROJ IGRE
+
+Za razvoj igre "Ctrl+Escape: Back to Start" koristili smo operacijski sustav Ubuntu i aplikaciju Visual Studio Code. Naša AR escape room igra je multiplayer iskustvo koje se pokreće online putem naše vlastite web stranice. Poslužitelj pokreće web aplikaciju koja integrira camera feed u kojem je ugrađena AR aplikacija. Ova aplikacija prepoznaje markere i prikazuje određene 3D modele koji predstavljaju ključne predmete u igri. Naša web aplikacija pokreće se preko FOI servera, osiguravajući stabilno i sigurno okruženje za sve korisnike. Web aplikacija je razvijena koristeći moderne web tehnologije, uključujući HTML, CSS i JavaScript. 
+
+Jedna od ključnih tehnologija korištenih za razvoj web stranica je Flask, Python framework koji omogućuje jednostavnu i brzu izradu web aplikacija. Flask je omogućio integraciju s našom bazom podataka, implementaciju API-ja i izgradnju cjelokupnog backenda aplikacije. Python u Flusku pružio je alate za upravljanje logikom igre i korisničkim podacima.
+
+AR komponenta igre razvijena je koristeći AR.js, biblioteku koja omogućava jednostavnu integraciju proširene stvarnosti unutar web preglednika. Kada korisnici pristupe web stranici i omoguće pristup kameri, AR.js prepoznaje unaprijed definirane markere u stvarnom svijetu i prikazuje pripadajuće 3D modele.
+
 ### 6.2. PLATFORME
 ### 6.3. SUSTAVSKI ZAHTJEVI
 
