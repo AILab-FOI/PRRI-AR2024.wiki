@@ -308,6 +308,13 @@ Pored toga, igra će biti objavljena na itch.io, popularnoj platformi za distrib
 
 ### 6.3. SUSTAVSKI ZAHTJEVI
 
+Za optimalno funkcioniranje igre "Ctrl+Escape: Back to Start", potrebno je zadovoljiti određene sustavske zahtjeve koji obuhvaćaju strojnu opremu, programsku opremu i mrežnu opremu.
+
+Što se tiče strojne opreme, ključni element je poslužitelj na kojem će se pokretati web aplikacija za AR. Ovaj poslužitelj mora biti dovoljno snažan da podrži obradu zahtjeva u stvarnom vremenu, upravljanje bazom podataka i komunikaciju između više igrača. Osim poslužitelja, potreban je i niz fizičkih markera koji će se koristiti u igri. Ovi markeri moraju biti jasno oblikovani i označeni kako bi ih AR aplikacija mogla prepoznati. Markeri će biti isprintani na papiru te trebaju biti postavljeni na strateškim mjestima unutar igraće površine kako bi omogućili optimalnu interakciju igrača s AR aplikacijom. 
+
+Za programsku opremu koristi se sustav poslužitelja Ubuntu. Web aplikacija je razvijena u Visual Studio Code, koristeći moderne web tehnologije kao što su HTML, CSS i JavaScript. Backend aplikacija upravlja pomoću Flask frameworka za Python. 
+
+Korištenje mrežne opreme ključno je za nesmetani rad igre. Poslužitelj mora biti povezan s pouzdanim internetskim pristupom, s propusnim opsegom dovoljno velikim da podnese višestruke istovremene korisnike bez gubitka performansi.
 
 
 ## <br> 7. PLAN RAZVOJA (Karlo Jagar)
