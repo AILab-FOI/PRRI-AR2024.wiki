@@ -165,6 +165,13 @@ Nadalje, igrači pronalaze mobitel svojeg zarobljenog kolege te na njemu je zapi
 Nakon što su igrači napokon sakupili svih 6 znamenaka završne šifre moraju otići do izlaznih vrata. Na vratima se nalazi model terminala za otključavanje vrata. Točnim upisivanjem znamenaka šifre, dobivaju niz krivo raspoređenih slova. Kada dešifriraju niz slova, igrači moraju reći dobivenu riječ te time deaktiviraju kontrolu AI (umjetne inteligencije) i spašavaju sebe i svojeg zatočenog kolegu. 
 
 ### 3.2. POSTAVKE SVIJETA
+
+Svijet igre "Ctrl+Escape: Back to Start" smješten je u stvarnom prostoru zgrade 2 Fakulteta organizacije i informatike (FOI), točnije u holu te zgrade. Ovaj hol je prostran i ispunjen raznim kutovima i objektima, savršen za skrivanje markera koji čine srž zagonetki unutar igre. Markeri su skriveni ispod hrpa knjiga, pričvršćeni na zidove, skriveni ispod stolova, iza televizora, i čak iza aparata za pića. Stol za stolni tenis, često korišten za odmor i opuštanje, sada postaje mjesto gdje se može pronaći ključni trag za bijeg. Svaki kutak hola krije potencijalno rješenje ili alat koji igrači moraju iskoristiti kako bi napredovali u igri.
+
+Fiktivna radnja priče smještena je u uzbudljive 90-te godine, doba kada je tehnologija počela značajno napredovati i transformirati svakodnevni život. Ovaj period donosi sa sobom nostalgični osjećaj, s klasičnim računalima, starim televizorima, igraćim konzolama i radijima koji ispunjavaju prostor. Svi ovi uređaji postavljeni su u prostoriji koja je služila kao istraživački laboratorij za razvoj AI tehnologije. Laboratorij je mjesto gdje su studenti i znanstvenici istraživači radili zajedno na stvaranju naprednih informatičkih sustava i još nepoznatih oblika umjetne inteligencije.
+
+Prostorija budućnosti, kako je nazivaju, opremljena je najnovijom tehnologijom tog doba. Računala su središnji dio laboratorija, često korištena za programiranje i simulacije. Televizori, koji su nekad služili za prikazivanje edukativnih materijala i demonstracija, sada su pokvareni i predstavljaju ključni element zagonetke koje igrači moraju riješiti. Igraće konzole, koje su bile izvor zabave i relaksacije za istraživače, sada skrivaju tragove i zagonetke koje vode ka rješenju misterije. Terminal za otključavanje vrata, sofisticiran i futuristički, predstavlja posljednju prepreku koju igrači moraju savladati kako bi pobjegli. Prostor također sadrži elemente iz stvarnog života koji su prilagođeni potrebama igre. Aparati za pića i stolovi za stolni tenis pružaju dodatne lokacije za skrivanje markera, dok stare knjige i dijagrami koji su rasuti po laboratoriju pomažu igračima da dekodiraju zagonetke.
+
 ### 3.3. LIKOVI
 
 
