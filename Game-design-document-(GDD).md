@@ -1,6 +1,6 @@
 # CTRL+ESCAPE: BACK TO THE START
 - Datum: 25.5.2024
-- Inačica: v1.3
+- Inačica: v1.4
 - Članovi tima: Paula Narančić, Tea Radić, Maks Patafta, Karlo Jagar, Luka Balažinec, Leo Ćavar, Adam Vojak, Ivan Juras, Marko Kir, Miroslav Nemeth, Petar Filjak, Dominik Černjević, Fran Martinović
 
 
@@ -268,9 +268,33 @@ Igra se odvija u dvorani (učionici) na fakultetu. Markeri su postavljeni po cij
 ## <br> 8. MARKETING I MONETIZACIJA (Paula Narančić)
 
 ### 8.1. MARKETINŠKA STRATEGIJA
+Naša AR Escape igra usmjerena je na različite demografske skupine, uključujući ljubitelje escape room igara, tehnološke entuzijaste i obitelji koje traže interaktivne igre za zajedničko sudjelovanje. Kako bismo dosegli ove korisnike, osmislili smo raznolike promotivne aktivnosti.
+
+Društvene mreže su ključne za dosezanje naše ciljane publike. Planiramo redovito objavljivati sadržaj koji prikazuje jedinstvenost naše igre, uključujući kratke videozapise koji demonstriraju AR iskustvo i interakciju s igrom. Korištenje platformi kao što su Facebook, Instagram, X i TikTok omogućit će nam da dosegnemo široku publiku. Na TikToku ćemo organizirati izazove pod hashtagom #AREscapeChallenge, potičući korisnike da dijele svoje iskustvo igranja.
+
+Influencer marketing bit će važan aspekt naše strategije. Partnerstvo s popularnim gaming influencerima omogućit će nam da dosegnemo širu publiku i iskoristimo njihovu vjerodostojnost kako bismo povećali povjerenje u našu igru. Suradnja s tehnološkim blogerima i portalima za recenzije i članke o igri dodatno će proširiti svijest o našoj igri.
+
+Planiramo ponuditi besplatnu demo verziju igre kako bismo potaknuli korisnike da isprobaju igru prije nego što se odluče na kupnju. Organizirat ćemo događaje uživo i online turnire s atraktivnim nagradama kako bismo potaknuli zajednicu na sudjelovanje i natjecanje. Ovi događaji ne samo da će povećati angažman korisnika, već će također poslužiti kao platforma za dobivanje povratnih informacija i daljnje unapređenje igre.
+
+PR članci i recenzije na gaming portalima i blogovima pomoći će nam u širenju svijesti o igri i privlačenju novih korisnika. Suradnja s medijima omogućit će nam da dosegnemo specifične segmente publike koji su zainteresirani za AR igre. Planiramo aktivno slati priopćenja za javnost i organizirati intervjue s ključnim članovima našeg tima kako bismo osigurali medijsku pokrivenost i povećali vidljivost naše igre.
+
+Prezentacije na gaming sajmovima i konferencijama omogućit će nam da igru predstavimo širokoj publici uživo. Organizirat ćemo i lokalne evente i AR radionice gdje potencijalni korisnici mogu isprobati igru i dobiti detaljniji uvid u njezine značajke. Ovi događaji također pružaju priliku za umrežavanje s drugim profesionalcima iz industrije i potencijalnim partnerima.
+
 ### 8.2. STRATEGIJA MONETIZACIJE
 
+Naša strategija monetizacije prilagođena je studentskom projektu, s ciljem stvaranja održivog modela prihoda koji je jednostavan za implementaciju i prihvatljiv korisnicima. Igra će biti dostupna za jednokratnu kupnju po cijeni od 4,99 EUR, što će korisnicima omogućiti pristup svim osnovnim sadržajima igre. Ova cijena je pristupačna za širu publiku, posebno za studente. 
 
+Ponudit ćemo nekoliko opcija kupnje unutar aplikacije kako bismo korisnicima omogućili dodatne pogodnosti bez visokih troškova:
+
+* Paketi zagonetki: Novi paketi zagonetki koji će obogatiti igru, po cijeni od 0,99 EUR po paketu.
+* Paketi hintova: Paketi hintova koji će korisnicima pomoći u rješavanju teških zagonetki, po cijeni od 0,49 EUR po paketu.
+
+
+Integrirat ćemo nenametljive oglase između razina igre kako bismo generirali dodatni prihod bez narušavanja korisničkog iskustva. Korisnici će imati opciju uklanjanja oglasa putem jednokratne kupnje unutar aplikacije po cijeni od 1,99 EUR.
+
+Poticat ćemo korisnike koji uživaju u igri da podrže razvoj projekta putem dobrovoljnih donacija. Integrirat ćemo opciju donacija unutar aplikacije i na našoj web stranici, omogućujući korisnicima da podrže daljnji razvoj igre u iznosima po njihovom izboru.
+
+Kombinacija ovih monetizacijskih strategija omogućit će nam da ostvarimo prihode potrebne za održavanje i razvoj igre, dok istovremeno nudimo korisnicima pristupačne i fleksibilne opcije.
 
 ## <br> 9. DODACI
 
@@ -299,3 +323,4 @@ Igra se odvija u dvorani (učionici) na fakultetu. Markeri su postavljeni po cij
 - v1.1 (22.5.2024) - Opisani vizuali igre.
 - v1.2 (24.5.2024) - Opisan narativ igre.
 - v1.3 (25.5.2024) - Opisani izazovi i nagrade unutar igre.
+- v1.4 (26.5.2024) - Opisani marketing i monetizacija.
