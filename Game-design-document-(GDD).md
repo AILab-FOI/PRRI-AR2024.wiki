@@ -294,6 +294,18 @@ Jedna od ključnih tehnologija korištenih za razvoj web stranica je Flask, Pyth
 AR komponenta igre razvijena je koristeći AR.js, biblioteku koja omogućava jednostavnu integraciju proširene stvarnosti unutar web preglednika. Kada korisnici pristupe web stranici i omoguće pristup kameri, AR.js prepoznaje unaprijed definirane markere u stvarnom svijetu i prikazuje pripadajuće 3D modele.
 
 ### 6.2. PLATFORME
+
+Igra "Ctrl+Escape: Back to Start" bit će objavljena na nekoliko ključnih platformi kako bi bila dostupna širokoj publici i omogućila igračima jednostavan pristup iz različitih uređaja.
+
+Prva platforma na kojoj će igra biti dostupna je web preglednik. Web aplikacija igre razvijena je tako da se može pokretati izravno unutar bilo kojeg modernog web preglednika, kao što su Google Chrome i Mozilla Firefox. Korištenjem web tehnologija kao što su HTML, CSS, JavaScript i AR.js, omogućili smo da igra bude lako dostupna bez potrebe za preuzimanjem ili instaliranjem dodatnog softvera. Igrači jednostavno posjete našu web stranicu, omoguće pristup kameri i odmah mogu započeti s igranjem AR Escape room-a. Ovo osigurava široku kompatibilnost s raznim operativnim sustavima, uključujući Windows, macOS, Linux, iOS i Android.
+
+Druga platforma na kojoj će igra biti objavljena je mobilni uređaj. Mobilni korisnici će moći pristupiti igri putem svojih mobilnih preglednika, a prilagođeni dizajn osigurava da su svi elementi igre responzivni i prilagođeni manjim ekranima.
+
+Kako bismo osigurali da igra može podržati zajedničko igranje i suradnju među igračima, igra će biti hostana na našim poslužiteljima unutar infrastrukture Fakulteta organizacije i informatike (FOI). To omogućuje komunikaciju između igrača, praćenje njihovog napretka i pohranu podataka u stvarnom vremenu.
+
+Pored toga, igra će biti objavljena na itch.io, popularnoj platformi za distribuciju digitalnih videoigara. Objavljivanjem na itch.io osiguravamo da igra bude dostupna širokoj publici, odnosno mogućnost lakšeg pristupa web aplikaciji. 
+
+
 ### 6.3. SUSTAVSKI ZAHTJEVI
 
 
