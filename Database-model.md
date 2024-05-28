@@ -1,2 +1,2 @@
 # Database model
-![PRRI](https://github.com/AILab-FOI/PRRI-AR2024/assets/120601143/4037db04-6b87-476f-995f-fe48a9cf67d5)
+![PRRI](https://github.com/AILab-FOI/PRRI-AR2024/assets/120601143/5f78b330-c818-488d-a7ea-ca5875509cbd)
