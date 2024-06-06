@@ -1,5 +1,5 @@
 # CTRL+ESCAPE: BACK TO THE START
-- Inačica: v1.5
+- Inačica: v1.6
 - Članovi tima: Paula Narančić, Tea Radić, Maks Patafta, Karlo Jagar, Luka Balažinec, Leo Ćavar, Adam Vojak, Ivan Juras, Marko Kir, Miroslav Nemeth, Petar Filjak, Dominik Černjević, Fran Martinović
 
 
@@ -68,7 +68,7 @@ Rješenja matematičke zagonetke su A = 6, B = 10, C = 18 i D = 33 što zajedno 
 
 Drugi igrač mora doći do laptopa i pronaći zaključanu datoteku te upisati šifru. U datoteci će pisati pozicija sljedećeg traga. Kada igrači dođu do sljedećeg traga i pronađu papir ponovo će skenirati marker na njemu. Ovdje će se opet pojaviti model laptopa i ispod njega će se na papiru nalaziti Sudoku zagonetka. U zagonetki će se na određenoj poziciji nalaziti simbol. Kada igrač ispuni cijelu zagonetku s brojevima onda će morati pročitati broj na toj poziciji koji je zapravo dio završne šifre. <br>
 
-Kada igrač na laptopu otvori datoteku prikazuje se trag "Na kučištu". Kada dođe do kučišta računala i riješi Sudoku kao rezultat dobiva znamenku 3.
+Kada igrač na laptopu otvori datoteku prikazuje se trag "Mašina". Kada dođe do mašine, pronađe i riješi Sudoku kao rezultat dobiva znamenku 3.
 
 <p align="center">
   <img src="https://opengameart.org/sites/default/files/styles/medium/public/laptop3D.png" height="250">
@@ -87,7 +87,7 @@ Rješenje ovog dijela zagonetke je trag "Ispod stola".
 
 Drugi igrač dolazi do sljedećeg markera i otkriva lozinku. Kada ju on unese u konzolu, disketa će se izbaciti van. Kada skenira marker koji se nalazi na papiru pokazuje mu se model diskete. Detaljnim proučavanjem diskete uočava da je riječ o poznatoj videoigri. Mora zaključiti da nešto povezano s videoigrom i njezinim omotom daje jednu od znamenki završne šifre. <br>
 
-Pošto se na disketi prikazuje slika videoigre Grand Theft Auto 5, igrač treba zaključiti da je rješenje ove zagonetke znamenka 5.
+Na papiru će pisati "Pronašli ste lozinku za otključavanje konzole!". Pošto se na disketi prikazuje slika videoigre Grand Theft Auto 5, igrač treba zaključiti da je rješenje ove zagonetke znamenka 5.
 
 <p align="center">
   <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/546089c6-d077-411a-a58e-4e5ee01eb155" height="250">
@@ -103,7 +103,7 @@ Kada prvi igrač skenira marker pojavljuje se model starih papira na kojima su p
 
 Drugi igrač dolazi do drugog kraja sobe i skenira marker na kojemu se nalazi model starog televizora. Na istom papiru se nalazi slika sa setom spojenih žica. Nakon što prvi igrač drugome dobro pročita sve upute i drugi igrač dobro odreže sve žice ostat će samo jedna. Ispod slike će pisati da je jedna od znamenka završne šifre jednaka broju slova od boje žice koja je ostala zadnja na sklopu. <br>
 
-Žica koja će ostati nakon točnog rješavanja ove zagonetke je bijele boje, što znači da je rješenje znamenka 6.
+Na papiru će pisati "Znamenka je jednaka broju slova od boje žice koja je ostala". Žica koja će ostati nakon točnog rješavanja ove zagonetke je bijele boje, što znači da je rješenje znamenka 6.
 
 <p align="center">
   <img src="https://opengameart.org/sites/default/files/styles/medium/public/ekran_goruntusu_63.png" height="250">
@@ -128,7 +128,7 @@ Nakon što oba igrača prevedu svoje kodove dobiti će brojeve 12 i 4. Kada ih p
 #### 6. Zagonetka
 Prvi igrač skenira marker nakon čega mu se pojavljuje model mobitela. Na istom papiru se nalazi niz brojeva koji simboliziraju način unosa slova na starom tipu mobitela na tipke. Igrači se moraju prisjetiti rasporeda tipki na tipkovnici i slova na pojedinoj tipki kako bi dešifrirali ovaj trag. Točnim rješavanjem će dobiti informaciju o tome gdje se nalazi sljedeći dio zagonetke. <br>
 
-Točnim dešifriranjem koda 444 9999 2 7 555 666 222 33 dobiva se trag "Iza ploče".
+Točnim dešifriranjem koda 444 9999 2 6 2 7777 444 66 33 dobiva se trag "Iza mašine".
 
 <p align="center">
   <img src="https://opengameart.org/sites/default/files/styles/medium/public/3_118.png" height="250">
@@ -140,7 +140,7 @@ Točnim dešifriranjem koda 444 9999 2 7 555 666 222 33 dobiva se trag "Iza plo�
 
 Drugi igrač pronalazi drugi dio zagonetke i skenira marker gdje mu se prikazuje model ekrana na zidu. Na ekranu se nalazi niz Emoji-a. Na papiru ispod markera nalaze se upute za dešifriranje ovog koda. Nakon što se oduzmu brojevi koji se dobe rješavanjem zagonetke dobiva se znamenka koja se treba oduzeti sa brojem 7 kako bi se dobila zadnja znamenka šifre. <br>
 
-Ako se Emoji-i dešifriraju dobiva se 79 - 64 što daje 15 kao rezultat. Kada se 15 oduzme sa 7 kao rezultat se dobiva znamenka 8.
+Ako se Emoji-i dešifriraju dobiva se 79 - 64 što daje 15 kao rezultat. Na papiru piše "Oduzmi rješenje sa sretnim brojem". Kada se 15 oduzme sa 7 kao rezultat se dobiva znamenka 8.
 
 <p align="center">
   <img src="https://github.com/AILab-FOI/PRRI-AR2024/assets/126482807/9984ff58-bf43-4d05-886f-c8ed7ddb21be" height="250">
@@ -385,3 +385,4 @@ Kombinacija ovih monetizacijskih strategija omogućit će nam da ostvarimo priho
 - v1.3 (25.5.2024) - Opisani izazovi i nagrade unutar igre.
 - v1.4 (26.5.2024) - Opisani marketing i monetizacija te dodana rješenja za sve zagonetke.
 - v1.5 (27.5.2024) - Opisane postavka svijeta igre te likovi i njihove uloge u igri. Nabrojani strojevi igre korišteni za razvoj, platforme na kojima će igra biti objavljena i sustavski zahtjevi za igru.
+- v1.6 (6.6.2024) - Ispravljene i usklađene sve zagonetke videoigre.
