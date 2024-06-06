@@ -390,4 +390,4 @@ Kombinacija ovih monetizacijskih strategija omogućit će nam da ostvarimo priho
 - v1.3 (25.5.2024) - Opisani izazovi i nagrade unutar igre.
 - v1.4 (26.5.2024) - Opisani marketing i monetizacija te dodana rješenja za sve zagonetke.
 - v1.5 (27.5.2024) - Opisane postavka svijeta igre te likovi i njihove uloge u igri. Nabrojani strojevi igre korišteni za razvoj, platforme na kojima će igra biti objavljena i sustavski zahtjevi za igru.
-- v1.6 (6.6.2024) - Ispravljene i usklađene sve zagonetke videoigre. Opisani
+- v1.6 (6.6.2024) - Ispravljene i usklađene sve zagonetke videoigre. Opisano sučelje i korisničko iskustvo.
