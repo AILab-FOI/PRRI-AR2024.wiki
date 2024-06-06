@@ -158,6 +158,11 @@ Kada se znamenke 935638 pretvore u slova dobiva se "ONRENU". Kada se slova presl
 </p> <br>
 
 ### 2.4. SUČELJE I KORISNIČKO ISKUSTVO
+Kada se aplikacija pokrene, igrače dočekuje početna stranica s imenom igre "Ctrl + Escape: Back to the Start" i kratkim opisom scenarija igre. Ova retro hakerska igra, stilizirana u crnoj i zelenoj boji, vodi igrače kroz uzbudljivi svijet kodiranja i dešifriranja, u kojem moraju surađivati kako bi pobjegli iz virtualne sobe za bijeg.
+
+Nakon uvodnog scenarija, sljedeći dio stranice detaljno opisuje pravila igre. Dva igrača se moraju uključiti u "lobby" igre. Prvi igrač koji se pridruži postaje administrator i ima mogućnost pokretanja igre. Cilj igre je skenirati markere na papiru pomoću kamere mobilnog uređaja kako bi se otkrili 3D modeli predmeta. Nakon svakog skeniranja, prikazuje se dodatni opis modela i popratni zadaci koje igrači moraju riješiti. Konačni cilj je skenirati marker na vratima kako bi se otvorila posebna stranica za unos zadnje šifre koja omogućava izlazak iz escape rooma. Nakon što administrator pokrene igru, otvara se nova stranica s prikazom stražnje kamere igračeva mobitela. Ova stranica je također dizajnirana u retro hackerskom stilu s dominantnim crnim i zelenim bojama, kako bi se zadržao konzistentan vizualni dojam kroz cijelo korisničko sučelje.
+
+Kada igrači skeniraju markere na papiru, na njihovim mobitelima se pojavljuju 3D modeli predmeta. Svaki model dolazi s dodatnim opisom i popratnim zadacima koje igrači moraju riješiti kako bi napredovali u igri. Ovi zadaci su ključni za napredovanje i otkrivanje šifre potrebne za završetak igre. Nakon što igrači riješe sve zadatke, moraju skenirati marker na vratima. Ovaj marker otvara posebnu stranicu za unos zadnje šifre. Nakon što ispravno unesu šifru, igrači uspješno izlaze iz escape rooma, završavajući igru.
 
 
 
@@ -385,4 +390,4 @@ Kombinacija ovih monetizacijskih strategija omogućit će nam da ostvarimo priho
 - v1.3 (25.5.2024) - Opisani izazovi i nagrade unutar igre.
 - v1.4 (26.5.2024) - Opisani marketing i monetizacija te dodana rješenja za sve zagonetke.
 - v1.5 (27.5.2024) - Opisane postavka svijeta igre te likovi i njihove uloge u igri. Nabrojani strojevi igre korišteni za razvoj, platforme na kojima će igra biti objavljena i sustavski zahtjevi za igru.
-- v1.6 (6.6.2024) - Ispravljene i usklađene sve zagonetke videoigre.
+- v1.6 (6.6.2024) - Ispravljene i usklađene sve zagonetke videoigre. Opisani
