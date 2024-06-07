@@ -1,5 +1,5 @@
 # CTRL+ESCAPE: BACK TO THE START
-- Inačica: v1.6
+- Inačica: v1.7
 - Članovi tima: Paula Narančić, Tea Radić, Maks Patafta, Karlo Jagar, Luka Balažinec, Leo Ćavar, Adam Vojak, Ivan Juras, Marko Kir, Miroslav Nemeth, Petar Filjak, Dominik Černjević, Fran Martinović
 
 
@@ -324,16 +324,97 @@ Korištenje mrežne opreme ključno je za nesmetani rad igre. Poslužitelj mora 
 
 ## <br> 7. PLAN RAZVOJA (Karlo Jagar)
 
+Plan razvoja igre "Ctrl+Escape: Back to Start" detaljno opisuje ključne faze projekta, vremenske rokove, potrebne resurse, financijske aspekte te analizu potencijalnih rizika. Cilj ovog plana je osigurati da se projekt razvija unutar zadanih rokova i budžeta, uz visokokvalitetan ishod koji zadovoljava potrebe i očekivanja korisnika
+
 ### 7.1. KLJUČNE TOČKE
+
+#### 7.1.1. PLANIRANJE I ISTRAŽIVANJE (OŽUJAK)
+
+* **Definiranje ciljeva i zahtjeva igre:** Razvoj jasne vizije igre i definiranje ciljeva koji se žele postići. Sastanak s ključnim interesnim stranama kako bi se definirali osnovni zahtjevi i funkcionalnosti. Dokumentacija koja opisuje osnovne elemente igre, uključujući gameplay, vizualne elemente, zvukove i interakcije. <br>
+* **Istraživanje dostupnih tehnologija:** Pregled postojećih AR tehnologija, poput AR.js i drugih potencijalnih alata za proširenu stvarnost. Analiza kompatibilnosti različitih preglednika i uređaja s ciljem odabira najprikladnijih tehnologija. Procjena potrebnih resursa za integraciju AR tehnologija u web aplikaciju. <br>
+* **Izrada detaljnog plana projekta:** Sastavljanje sveobuhvatnog plana projekta s jasnim vremenskim rokovima i zadacima za svaki član tima. Identifikacija ključnih faza razvoja, uključujući planiranje, razvoj prototipa, implementaciju, testiranje i lansiranje. Izrada procjene potrebnih resursa, uključujući ljude, tehnologiju i financije. <br>
+* **Sastavljanje tima i definiranje uloga:** Formiranje interdisciplinarnog tima koji uključuje programere, dizajnere, zvučne inženjere i marketinške stručnjake. Jasno definiranje uloga i odgovornosti svakog člana tima kako bi se osiguralo učinkovit rad i komunikacija. <br>
+
+#### 7.1.2. RAZVOJ PROTOTIPA (OŽUJAK - TRAVANJ)
+
+* **Razvoj osnovnog AR modela:** Implementacija osnovnih funkcionalnosti AR aplikacije, uključujući prepoznavanje markera i prikaz 3D modela. Izrada jednostavnog prototipa koji će poslužiti kao osnova za daljnji razvoj. <br>
+* **Implementacija inicijalnih zagonetki:** Razvoj i testiranje prvih zagonetki koje će se koristiti u igri, s fokusom na interaktivnost i izazovnost. Integracija zagonetki s AR modelom kako bi se osigurala kohezivna igra. <br>
+* **Testiranje prototipa:** Provođenje testiranja s manjom grupom korisnika kako bi se prikupile povratne informacije o prototipu. Analiza povratnih informacija i identifikacija područja za poboljšanje. <br>
+* **Iteracija na temelju povratnih informacija:** Provođenje iterativnog procesa poboljšanja prototipa na temelju povratnih informacija korisnika. Implementacija potrebnih promjena i optimizacija kako bi se osiguralo bolje korisničko iskustvo. <br>
+
+#### 7.1.3. RAZVOJ I IMPLEMENTACIJA (TRAVANJ - SVIBANJ)
+
+* **Proširenje prototipa:** Dodavanje novih zagonetki, AR elemenata i interakcija kako bi se proširio prototip. Razvoj svih planiranih funkcionalnosti igre, uključujući sustav za više igrača. <br>
+* **Optimizacija performansi:** Poboljšanje performansi web aplikacije i AR komponenti kako bi se osigurala glatka igra na različitim uređajima. Provođenje testiranja performansi i optimizacija koda kako bi se smanjila latencija i poboljšala stabilnost. <br>
+* **Razvoj sučelja za više igrača:** Implementacija komunikacijskih kanala i mehanizama za suradnju među igračima. Testiranje i optimizacija sustava za više igrača kako bi se osiguralo glatko iskustvo za sve korisnike. <br>
+* **Integracija zvuka i glazbe:** Dodavanje zvučnih efekata i glazbe kako bi se poboljšalo iskustvo igranja. Testiranje i optimizacija zvučnih elemenata kako bi se osigurala visoka kvaliteta zvuka. <br>
+* **Testiranje na različitim platformama:** Provođenje testiranja na desktop i mobilnim uređajima kako bi se osigurala kompatibilnost. Identifikacija i ispravljanje problema specifičnih za određene platforme. <br>
+
+#### 7.1.4. TESTIRANJE I POLIRANJE (SVIBANJ - LIPANJ)
+
+* **Beta testiranje:** Lansiranje beta verzije igre i prikupljanje povratnih informacija od korisnika. Provođenje detaljne analize povratnih informacija i identifikacija ključnih problema. <br>
+* **Ispravljanje bugova:** Identifikacija i ispravljanje tehničkih problema i bugova kako bi se osigurala stabilnost igre. Provođenje iterativnog testiranja kako bi se osigurala visoka kvaliteta konačne verzije igre. <br>
+* **Optimizacija korisničkog sučelja:** Poboljšanje korisničkog sučelja i iskustva igranja (UX) kako bi se osigurala intuitivna i ugodna igra. Provođenje testiranja korisničkog sučelja i implementacija potrebnih promjena. <br>
+* **Poliranje grafika i animacija:** Dovršavanje grafičkih elemenata i animacija za konačnu verziju igre. Provođenje testiranja vizualnih elemenata i optimizacija kako bi se osigurala visoka kvaliteta grafike. <br>
+
+#### 7.1.5. LANSIRANJE I PODRŠKA (LIPANJ)
+
+* **Postavljanje igre na platforme:** Objavljivanje igre na web stranici, itch.io i drugim odabranim platformama. Osiguravanje da je igra dostupna i lako pristupačna korisnicima na različitim uređajima. <br>
+* **Marketinške aktivnosti:** Provođenje promotivnih kampanja kako bi se povećala vidljivost igre. Korištenje različitih kanala, uključujući društvene mreže, PR članke i influencer marketing. <br>
+* **Tehnička podrška korisnicima:** Pružanje tehničke podrške korisnicima i rješavanje problema nakon lansiranja. Implementacija sustava za praćenje i odgovaranje na povratne informacije korisnika. <br>
+* **Praćenje povratnih informacija:** Prikupljanje povratnih informacija korisnika i izdavanje ažuriranja kako bi se unaprijedila igra. Provođenje kontinuiranog praćenja performansi igre i implementacija potrebnih poboljšanja. <br>
+
 ### 7.2. PREGLED PRORAČUNA
+
+#### 7.2.1. TROŠKOVI RAZVOJA
+
+* **Tehnološki troškovi:** Troškovi za poslužitelje, razvojne alate i licence za softver. Procjena troškova za nabavku potrebne opreme i softverskih licenci. <br>
+* **Prototipiranje:** Troškovi za ispis markera, razvoj i testiranje prototipa. Procjena troškova materijala i resursa potrebnih za prototipiranje. <br>
+
+#### 7.2.2. TROŠKOVI MARKETINGA
+
+* **Promocija na društvenim mrežama:** Troškovi za kampanje na platformama kao što su Facebook, Instagram, X i TikTok. Procjena troškova za izradu i objavljivanje promotivnih sadržaja. <br>
+* **Influencer marketing:** Troškovi suradnje s gaming influencerima i tehnološkim blogerima. Procjena troškova za honorare influencera i troškove organizacije promotivnih događaja. <br>
+* **PR aktivnosti:** Troškovi za PR članke, recenzije i suradnje s medijima. Procjena troškova za izradu i distribuciju PR materijala. <br>
+
+#### 7.2.3. OPERATIVNI TROŠKOVI
+
+* **Hosting i infrastruktura:** Troškovi za održavanje servera i mrežne infrastrukture. Procjena troškova za hosting i mrežne usluge. <br>
+* **Podrška korisnicima:** Troškovi za pružanje tehničke podrške korisnicima. Procjena troškova za tim za podršku i alate za praćenje korisničkih upita. <br>
+
+#### 7.2.4. NEPLANIRANI TROŠKOVI
+
+* **Rezerva za nepredviđene troškove:** Sredstva za nepredviđene troškove tijekom razvoja ili nakon lansiranja. Procjena rezerve na temelju ukupnog proračuna i potencijalnih rizika. <br>
+
 ### 7.3. ANALIZA RIZIKA
+
+#### 7.3.1. TEHNIČKI RIZICI
+
+* **Neispravnost AR tehnologije:** Rizik da AR komponenta ne funkcionira ispravno na svim uređajima, što može negativno utjecati na korisničko iskustvo. Plan za ublažavanje je provođenje temeljitog testiranja na različitim uređajima i operativnim sustavima kako bi se identificirali i ispravili potencijalni problemi. <br>
+* **Problemi s kompatibilnošću:** Rizik od problema s različitim preglednicima i operativnim sustavima, što može ograničiti dostupnost igre. Plan za ublažavanje je korištenje standardiziranih tehnologija i alata koji osiguravaju široku kompatibilnost te kontinuirano testiranje. <br>
+
+#### 7.3.2. ORGANIZACIJSKI RIZICI
+
+* **Nedostatak resursa:** Rizik da tim neće imati dovoljno resursa ili vremena za dovršetak projekta prema planu. Plan za ublažavanje je precizno planiranje resursa i postavljanje realnih rokova, uz kontinuirano praćenje napretka projekta. <br>
+* **Komunikacijski problemi:** Rizik od poteškoća u koordinaciji i komunikaciji unutar tima, što može dovesti do kašnjenja ili nesporazuma. Plan za ublažavanje je implementacija učinkovitih alata za komunikaciju i redoviti sastanci tima kako bi se osiguralo jasno i pravovremeno prenošenje informacija. <br>
+
+#### 7.3.3. TRŽIŠNI RIZICI
+
+* **Niska prihvaćenost na tržištu:** Rizik da igra neće biti dobro prihvaćena od strane korisnika, što može utjecati na uspjeh projekta. Plan za ublažavanje je provođenje temeljitog istraživanja tržišta i testiranje prototipa kako bi se osiguralo da igra zadovoljava potrebe i očekivanja ciljane publike. <br>
+* **Konkurencija:** Rizik od prisutnosti drugih sličnih igara na tržištu koje mogu umanjiti našu tržišnu prednost. Plan za ublažavanje je razvijanje jedinstvenih i inovativnih elemenata igre koji će je izdvojiti od konkurencije te kontinuirano praćenje tržišnih trendova.
+
+#### 7.3.4. FINANCIJSKI RIZICI
+ 
+* **Prekoračenje proračuna:** Rizik da troškovi premaše predviđeni proračun, što može dovesti do financijskih problema. Plan za ublažavanje je detaljno planiranje proračuna i redovito praćenje troškova kako bi se osiguralo da se projekt razvija unutar zadanih financijskih okvira. <br>
+
+* **Nedostatak financijskih sredstava:** Rizik od nedostatka financijskih sredstava za dovršetak projekta, što može ugroziti razvoj i lansiranje igre. Plan za ublažavanje je osiguranje alternativnih izvora financiranja, kao što su crowdfunding kampanje ili partnerstva, te stvaranje rezerve za nepredviđene troškove. <br>
 
 
 
 ## <br> 8. MARKETING I MONETIZACIJA (Paula Narančić)
 
 ### 8.1. MARKETINŠKA STRATEGIJA
-Naša AR Escape igra usmjerena je na različite demografske skupine, uključujući ljubitelje escape room igara, tehnološke entuzijaste i obitelji koje traže interaktivne igre za zajedničko sudjelovanje. Kako bismo dosegli ove korisnike, osmislili smo raznolike promotivne aktivnosti.
+Naša AR Escape Room igra usmjerena je na različite demografske skupine, uključujući ljubitelje escape room igara, tehnološke entuzijaste i obitelji koje traže interaktivne igre za zajedničko sudjelovanje. Kako bismo dosegli ove korisnike, osmislili smo raznolike promotivne aktivnosti.
 
 Društvene mreže su ključne za dosezanje naše ciljane publike. Planiramo redovito objavljivati sadržaj koji prikazuje jedinstvenost naše igre, uključujući kratke videozapise koji demonstriraju AR iskustvo i interakciju s igrom. Korištenje platformi kao što su Facebook, Instagram, X i TikTok omogućit će nam da dosegnemo široku publiku. Na TikToku ćemo organizirati izazove pod hashtagom #AREscapeChallenge, potičući korisnike da dijele svoje iskustvo igranja.
 
@@ -391,3 +472,4 @@ Kombinacija ovih monetizacijskih strategija omogućit će nam da ostvarimo priho
 - v1.4 (26.5.2024) - Opisani marketing i monetizacija te dodana rješenja za sve zagonetke.
 - v1.5 (27.5.2024) - Opisane postavka svijeta igre te likovi i njihove uloge u igri. Nabrojani strojevi igre korišteni za razvoj, platforme na kojima će igra biti objavljena i sustavski zahtjevi za igru.
 - v1.6 (6.6.2024) - Ispravljene i usklađene sve zagonetke videoigre. Opisano sučelje i korisničko iskustvo.
+- v1.7 (7.6.2024) - Opisan plan razvoja igre.
