@@ -463,6 +463,7 @@ Kombinacija ovih monetizacijskih strategija omogućit će nam da ostvarimo priho
 
 ### 9.3. RJEČNIK
 - glTF - Graphics Library Transmission Format
+- PR - Public Relations
 
 ### 9.4. DNEVNIK PROMJENA
 - v1.0 (21.5.2024) - Kreirana struktura dokumenta i dodane licence za sve korištene modele unutar projekta. Napisani tekstovi za dijelove 2. Igranje, 2.1. Osnovne mehanike i 2.2. Progresija te dodani novi pojmovi u rječnik.
