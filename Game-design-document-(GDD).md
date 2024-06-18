@@ -4,14 +4,7 @@
 
 
 
-## <br> 1. SAŽETAK
-### 1.1. KONCEPT IGRE
-### 1.2. JEDINSTVENOST
-### 1.3. CILJNA PUBLIKA
-
-
-
-## <br> 2. IGRANJE (Luka Balažinec)
+## <br> 1. IGRANJE (Luka Balažinec)
 Ovaj dio dokumenta će se baviti svim funkcionalnostima povezanim sa igranjem unutar naše mobilne videoigre. Korisnici će se pridružiti i upravljati videoigrom preko svojeg mobilnog uređaja njezinim otvaranjem na internetskom pregledniku. Naša AR videoigra, tematski zasnovana na konceptu Escape Room-a donosi jedinstveno i uzbudljivo iskustvo za njezine igrače. Kombinacijom stvarnog okruženja i različitih virtualnih elemenata, igrači će biti suočeni sa brojem izazova i zagonetki. Ova kombinacija omogućuje igračima da dožive osjećaj fizičkog prisustva u digitalnom svijetu, što dodatno pojačava uvučenost u igru i zabavu. <br>
 
 Kroz interaktivnost korisnika, igrači će imati aktivnu ulogu u rješavanju zagonetki i izazova, potičući ih na sudjelovanje i angažman. Osim što će moći fizički manipulirati virtualnim objektima, korisnici će pomoću digitalnih objekata otključavati skrivene tragove ili otkrivati nove informacije. Ova interaktivnost dodatno povećava užitak i angažman igrača. Naglašavajući timski rad, istaknut ćemo mogućnost suradnje među igračima kako bi riješili složenije zagonetke, dodajući elemente socijalnog iskustva. Dinamična priroda igre osigurat će da se prilagodi ponašanju igrača i njihovom napretku, pružajući personalizirano iskustvo i uvijek izazovne situacije. Ovo osigurava da igra uvijek ostaje intrigantna i prilagođena individualnim potrebama svakog igrača. <br>
@@ -20,19 +13,19 @@ Osim toga, bit će detaljno opisane osnovne mehanike igre koje će sadržavati o
 
 Nakon toga, detaljno će se navesti sve vrste izazova i nagrada koje će se nalaziti unutar videoigre. Izazovi će biti raznovrsni, uključujući logičke zagonetke, fizičke izazove, traženje skrivenih predmeta te suradnju s drugim igračima. Nagrade unutar videoigre će biti znamenke finalne šifre za izlazak iz zaključane sobe unutar koje se oni nalaze. Detaljan pregled izazova i nagrada pomoći će igračima da stvore strategiju za uspješno savladavanje igre te ih motivirati da istraže sve mogućnosti koje igra nudi. Na kraju će biti vizualno prikazano i opisano sučelje naše videoigre i njezino korisničko iskustvo pomoću pregleda sheme upravljanja. Ovo će omogućiti igračima brzo razumijevanje sučelja i intuitivno upravljanje kroz igru.
 
-### 2.1. OSNOVNE MEHANIKE
+### 1.1. OSNOVNE MEHANIKE
 Cijeli projekt izrade AR videoigre se temelji na open-source biblioteci AR.js koja omogućuje jednostavnu integraciju AR funkcionalnosti u web aplikacije. Ova biblioteka koristi tehnologiju web preglednika i podržava širok spektar uređaja, uključujući mobilne telefone i računalne sustave. Jedna od ključnih značajki AR.js biblioteke je njezina jednostavnost korištenja, gdje se AR iskustava mogu kreirati koristeći samo HTML, CSS i JavaScript, bez potrebe za preuzimanjem dodatnih alata. AR.js podržava različite vrste sadržaja poput 3D modela, videozapisa, slika i teksta. Ova biblioteka također pruža podršku za praćenje pozicije i orijentacije uređaja koristeći senzore poput akcelerometra i žiroskopa. To korisnicima omogućuje da se kreću i istražuju AR prostor oko sebe. <br>
 
 Kako bi korisnici uopće mogli igrati videoigru kao preduvjet im je potreban mobilni uređaj, stabilna internetska veza i ispravna kamera. Kada se videoigra pokrene na internetskoj stranici ona će korisnika pitati za dopuštenje korištenja kamere. Kada on to potvrdi sučelje videoigre će se učitati sa ekranom koji snima scenu stražnje kamere na mobitelu igrača. Kako bi igrač komunicirao s našom videoigrom potrebni su nam markeri i uzorci. Oni omogućuju prepoznavanje i praćenje slika u stvarnom svijetu kako bi se postigla interaktivna proširena stvarnost. Markeri predstavljaju posebno dizajnirane obrasce koji se postavljaju u stvarnom okruženju u obliku isprintane slike na papiru i služe kao referentne točke za AR aplikaciju. Oni se stvaraju korištenjem različitih alata za dizajniranje markera koji se zatim spremaju u odabrani slikovni format poput PNG, JPEG i GIF. Svaki marker mora u paru imati i svoju datoteku uzorka. Ona se implementira u direktorij videoigre i koristi se za povezivanje i prepoznavanje markera kada se skeniraju pomoću kamere. Mi smo za svrhe našeg projekta koristili online alat AR.js Marker Training. Kada se markeri postave u stvarno okruženje, aplikacija može dinamički prikazati digitalni sadržaj na ekranu koji je povezan s tim markerima, poput 3D modela, animacija i teksta. Prednosti korištenja markera su pouzdanost, brzina, preciznost i stabilnost prepoznavanja čak i u lošim uvjetima osvjetljenja i pozadina. <br>
 
 Kako bi se igračima stvorio vizualni element nakon skeniranja markera potrebni su nam 3D modeli koji omogućuju prikazivanje digitalnog svijeta unutar stvarnog okruženja korisnika. Ovi modeli često predstavljaju objekte, likove ili scene koje se dinamički prikazuju na ekranu korisnikovog uređaja kada se koristi AR aplikacija. Za kreiranje i dorađivanje modela za svrhe našeg projekta koristili smo Blender. On je besplatan, open-source alat za 3D modeliranje, animaciju i renderiranje koji nudi razne mogućnosti za izradu detaljnih 3D modela. Kada se modeli stvore u Blenderu, mogu se jednostavno integrirati u projektni direktorij u formatu glTF. Ovi modeli se skeniranjem dinamički prikazuju na korisnikovom ekranu, stvarajući uzbudljiva i interaktivna AR iskustva. Pošto je tematika našeg projekta temeljena na retro futurizmu, modeli su bili odabrani i izrađeni s ciljem da prate konzistentnost igre. Modeli koji će se nalaziti unutar igre su slušalice, radio, kalkulator, laptop, skener, disketa igre, papiri, TV, računalo, terminal, telefon, zidni ekran i tipkovnica. 
 
-### 2.2. PROGRESIJA
+### 1.2. PROGRESIJA
 U AR Escape Room videoigri naziva "Ctrl+Escape: Back to the Start", igrači će biti uvučeni u napetu digitalnu avanturu gdje će se suočiti s intrigantnim zagonetkama koje će biti srž cjelokupnog iskustva. Videoigra će biti smještena u kompleksu Fakulteta organizacije i informatike (FOI). Priča započinje u sobi budućnosti, gdje igrači otkrivaju da su zarobljeni u virtualnom svijetu stvorenim genijalnom, ali ludom umjetnom inteligencijom. Ona je kroz upravljanje sigurnosnim sustavom odlučila preuzeti kontrolu i zatvoriti sve prisutne unutar jedne sobe. Grupa stručnjaka mora surađivati kako bi deaktivirala AI i oslobodila se iz sobe. Oni to moraju učiniti prije isteka vremena, nakon čega će AI preuzeti potpunu kontrolu. Njihov jedini izlaz je rješavanje tajne zagonetke koja će ih vratiti u stvarni svijet. Cilj igre je pronaći ključ koji će osloboditi igrače iz sobe u koju ih je zaključao AI. Igrači moraju surađivati i koristiti svoje jedinstvene vještine kako bi riješili zagonetke, pronašli tragove i deaktivirali AI sustav. Dok istražuju prostoriju, igrači će primijetiti različite predmete i uređaje koji bi mogli biti ključni za njihov bijeg. Možda će naići na zaključana vrata koja čekaju na pravo kombinaciju znamenki ili na kompjuterski terminal koji zahtijeva hakiranje kako bi se pristupilo skrivenim informacijama. Inženjer može biti od pomoći pri rastavljanju i ponovnom sastavljanju uređaja, dok bi programer mogao pronaći ranjivosti u AI kodu. U međuvremenu, kreativni um u timu može primijetiti uzorke i simbole koji su ključni za rješavanje zagonetki. Dok vrijeme istječe, napetost raste, a igrači moraju brzo misliti i djelovati kako bi izbjegli potpunu kontrolu nad sobom od strane ludog AI-a. Njihov opstanak ovisi o njihovoj sposobnosti da surađuju, budu promišljeni i odlučni u suočavanju sa sve izazovnijim preprekama. <br>
 
 Da izađu iz sobe moraju otključati vrata čija šifra se sastoji od 6 znamenaka. Kako bi dobili sve znamenke i izašli van moraju riješiti sve zagonetke koje se nalaze u sobi. U sobi se ukupno nalazi 12 markera koji su raspodijeljeni u 6 parova. Svaki par se sastoji od 2 povezana modela što znači da jedan vodi do drugog. Neke od zagonetka koje se mogu pronaći u sobi su logički i matematički zadaci, šablone za dešifriranje te zadaci koji zahtijevaju suradnju oba igrača. Neke zagonetke mogu biti trag same po sebi gdje se od igrača očekuje da nešto uoči ili zaključi. Markeri će biti postavljeni diljem cijele prostorije i neki će biti sakriveni unutar ili iza fizičkih objekata. Za rješavanje nekih zagonetki igrači će koristiti fizičke objekte koji su već prije postavljeni unutar prostorije. Rješavanjem zagonetke drugog modela u paru dobiva se jedna znamenka za završnu šifru. Kada se jedna zagonetka riješi povezani model će promijeniti izgled tako da igrači znaju da su prikupili određenu znamenku šifre. Parovi modela nisu povezani i igrači sami odabiru redoslijed rješavanja i tok igre. Nakon što prikupe sve znamenke moraju riješiti završnu zagonetku gdje moraju upisati brojeve i pretvoriti ih u završnu kodnu riječ za izlazak.
 
-### 2.3. IZAZOVI I NAGRADE
+### 1.3. IZAZOVI I NAGRADE
 
 #### 1. ZAGONETKA
 Prvi igrač skeniranjem markera vidi model slušalica i mora dešifrirati Morseov kod kako bi došao do sljedećeg traga. Igrač će ispod tog markera pronaći šablonu za rješavanje Morseovog koda i QR kod koji će, kada je skeniran, igrača usmjeriti na stranicu koja će mu preko zvučnika na mobitelu projicirati Morseov kod. Zvuk Morseovog koda ćemo sami snimiti tako da igraču daje slova koja mora spojiti u riječ koja ga vodi do mjesta sljedećeg markera u paru <br>
@@ -166,9 +159,9 @@ Kada igrači skeniraju markere na papiru, na njihovim mobitelima se pojavljuju 3
 
 
 
-## <br> 3. PRIČA I OKRUŽJE (Maks Patafta)
+## <br> 2. PRIČA I OKRUŽJE (Maks Patafta)
 
-### 3.1. NARATIV
+### 2.1. NARATIV
 
 Radnja igre "Ctrl+Escape: Back to Start" smještena je u 90-ima, u vrijeme kada je tehnologija počela doživljavati svoj procvat. Dva glavna lika, Inženjer i Programer, zapeli su u prostoriji budućnosti koju je zloglasna umjetna inteligencija (AI) zaključala. Priča počinje kada ova dva stručnjaka dolaze u prostorije stare zgrade Fakulteta organizacije i informatike (FOI), koja je služila kao istraživački laboratorij za razvoj AI tehnologije, kako bi se susreli sa svojim kolegom.
 
@@ -191,7 +184,7 @@ Nadalje, igrači pronalaze mobitel svojeg zarobljenog kolege te na njemu je zapi
 Nakon što su igrači napokon sakupili svih 6 znamenaka završne šifre moraju otići do izlaznih vrata. Na vratima se nalazi model terminala za otključavanje vrata. Točnim upisivanjem znamenaka šifre, dobivaju niz krivo raspoređenih slova. Kada dešifriraju niz slova, igrači moraju reći dobivenu riječ te time deaktiviraju kontrolu AI (umjetne inteligencije) i spašavaju sebe i svojeg zatočenog mentora.
 
 
-### 3.2. POSTAVKE SVIJETA
+### 2.2. POSTAVKE SVIJETA
 
 Svijet igre "Ctrl+Escape: Back to Start" smješten je u stvarnom prostoru zgrade 2 Fakulteta organizacije i informatike (FOI), točnije u holu te zgrade. Ovaj hol je prostran i ispunjen raznim kutovima i objektima, savršen za skrivanje markera koji čine srž zagonetki unutar igre. Markeri su skriveni ispod hrpa knjiga, pričvršćeni na zidove, skriveni ispod stolova, iza televizora, i čak iza aparata za pića. Stol za stolni tenis, često korišten za odmor i opuštanje, sada postaje mjesto gdje se može pronaći ključni trag za bijeg. Svaki kutak hola krije potencijalno rješenje ili alat koji igrači moraju iskoristiti kako bi napredovali u igri.
 
@@ -199,7 +192,7 @@ Fiktivna radnja priče smještena je u uzbudljive 90-te godine, doba kada je teh
 
 Prostorija budućnosti, kako je nazivaju, opremljena je najnovijom tehnologijom tog doba. Računala su središnji dio laboratorija, često korištena za programiranje i simulacije. Televizori, koji su nekad služili za prikazivanje edukativnih materijala i demonstracija, sada su pokvareni i predstavljaju ključni element zagonetke koje igrači moraju riješiti. Igraće konzole, koje su bile izvor zabave i relaksacije za istraživače, sada skrivaju tragove i zagonetke koje vode ka rješenju misterije. Terminal za otključavanje vrata, sofisticiran i futuristički, predstavlja posljednju prepreku koju igrači moraju savladati kako bi pobjegli. Prostor također sadrži elemente iz stvarnog života koji su prilagođeni potrebama igre. Aparati za pića i stolovi za stolni tenis pružaju dodatne lokacije za skrivanje markera, dok stare knjige i dijagrami koji su rasuti po laboratoriju pomažu igračima da dekodiraju zagonetke.
 
-### 3.3. LIKOVI
+### 2.3. LIKOVI
 
 U igri "Ctrl+Escape: Back to Start" glavni likovi su Inženjer i Programer. Zloglasna umjetna inteligencija AI nema ulogu igraćeg lika u igri, već predstavlja sustav koji upravlja igrom. Svaki od njih ima specifične uloge koje pridonose napretku radnje i rješavanju zagonetki unutar igre.
 
@@ -209,13 +202,13 @@ U igri "Ctrl+Escape: Back to Start" glavni likovi su Inženjer i Programer. Zlog
 
 **Umjetna inteligencija (AI)** je antagonist u igri i glavni uzrok problema s kojima se suočavaju Inženjer i Programer. AI je preuzeo kontrolu nad prostorima FOI-a, infiltrirajući se u sve predmete i sustave u laboratoriju. AI je zaključao glavni likove u futurističkoj sobi i njihovog trećeg kolegu u maloj, zaštićenoj prostoriji, te je postavio niz zagonetki kako bi ih držao zarobljenima. AI je namjerno rasporedio predmete i sakrio tragove koji vode do rješenja, koristeći napredne algoritme kako bi stvorio izazovne prepreke. Također, AI koristi manipulacije u stvarnom vremenu, poput generiranja nizova emojija na ekranu koji predstavljaju matematičke operacije, blokiranja disketnih pogona s kodiranim porukama, kreiranja ritmičnih Morseovih kodova, postavljanje binarnih zapisa na radio te zaključavanja datoteka na računalima koje zahtijevaju specifične šifre za pristup.
 
-## <br> 4. VIZUALI (Tea Radić)
+## <br> 3. VIZUALI (Tea Radić)
 
-### 4.1. VIZUALNI STIL
+### 3.1. VIZUALNI STIL
 Igra koristi retro futuristički stil s low-poly modelima. Dizajn je minimalistički, ali bogat detaljima koji podsjećaju na estetiku 80-ih godina s futurističkim elementima. 
 Inspiracija dolazi iz retro videoigara i tehnologije 80-ih godina, uključujući stare računalne terminale, CRT televizore, stara računala i slično. Kombinacija ovih elemenata s futurističkim detaljima stvara jedinstvenu atmosferu igre.
 
-### 4.2. OPIS 3D MODELA
+### 3.2. OPIS 3D MODELA
 **Model slušalica**:<br/>
 Over-ear slušalice, crne boje, s jastučićima za uši i trakom za glavu.
 * **Zagonetka**: Skeniranjem markera vidi se model slušalica i dešifriranjem Morseovog koda dolazi se do sljedećeg traga.
@@ -278,20 +271,20 @@ Model ima tipkovnicu za unos šifre, tipičnu za sigurnosne sustave. Pravokutnog
 * **Zagonetka**: Skeniranjem markera na vratima koristi se model terminala za otključavanje vrata pomoću kodne riječi.
 * **Poveznica na model**: https://www.turbosquid.com/3d-models/cc0-keypad-door-lock-3d-model-2196082
 
-### 4.3. DIZAJN OKRUŽJA
+### 3.3. DIZAJN OKRUŽJA
 Igra se odvija u dvorani (učionici) na fakultetu. Markeri su postavljeni po cijeloj dvorani, na stolovima, zidovima. Neki modeli su skriveni ispod stolova, stolica te na drugim mjestima.
 
 
-## <br> 5. ZVUK I GLAZBA (Adam Vojak)
+## <br> 4. ZVUK I GLAZBA (Adam Vojak)
 
-### 5.1. ZVUČNI EFEKTI
-### 5.2. GLAZBA
+### 4.1. ZVUČNI EFEKTI
+### 4.2. GLAZBA
 
 
 
-## <br> 6. TEHNIČKI OPIS (Maks Patafta)
+## <br> 5. TEHNIČKI OPIS (Maks Patafta)
 
-### 6.1. STROJ IGRE
+### 5.1. STROJ IGRE
 
 Za razvoj igre "Ctrl+Escape: Back to Start" koristili smo operacijski sustav Ubuntu i aplikaciju Visual Studio Code. Naša AR escape room igra je multiplayer iskustvo koje se pokreće online putem naše vlastite web stranice. Poslužitelj pokreće web aplikaciju koja integrira camera feed u kojem je ugrađena AR aplikacija. Ova aplikacija prepoznaje markere i prikazuje određene 3D modele koji predstavljaju ključne predmete u igri. Naša web aplikacija pokreće se preko FOI servera, osiguravajući stabilno i sigurno okruženje za sve korisnike. Web aplikacija je razvijena koristeći moderne web tehnologije, uključujući HTML, CSS i JavaScript. 
 
@@ -299,7 +292,7 @@ Jedna od ključnih tehnologija korištenih za razvoj web stranica je Flask, Pyth
 
 AR komponenta igre razvijena je koristeći AR.js, biblioteku koja omogućava jednostavnu integraciju proširene stvarnosti unutar web preglednika. Kada korisnici pristupe web stranici i omoguće pristup kameri, AR.js prepoznaje unaprijed definirane markere u stvarnom svijetu i prikazuje pripadajuće 3D modele.
 
-### 6.2. PLATFORME
+### 5.2. PLATFORME
 
 Igra "Ctrl+Escape: Back to Start" bit će objavljena na nekoliko ključnih platformi kako bi bila dostupna širokoj publici i omogućila igračima jednostavan pristup iz različitih uređaja.
 
@@ -323,27 +316,27 @@ Za programsku opremu koristi se sustav poslužitelja Ubuntu. Web aplikacija je r
 Korištenje mrežne opreme ključno je za nesmetani rad igre. Poslužitelj mora biti povezan s pouzdanim internetskim pristupom, s propusnim opsegom dovoljno velikim da podnese višestruke istovremene korisnike bez gubitka performansi.
 
 
-## <br> 7. PLAN RAZVOJA (Karlo Jagar)
+## <br> 6. PLAN RAZVOJA (Karlo Jagar)
 
 Plan razvoja igre "Ctrl+Escape: Back to Start" detaljno opisuje ključne faze projekta, vremenske rokove, potrebne resurse, financijske aspekte te analizu potencijalnih rizika. Cilj ovog plana je osigurati da se projekt razvija unutar zadanih rokova i budžeta, uz visokokvalitetan ishod koji zadovoljava potrebe i očekivanja korisnika
 
-### 7.1. KLJUČNE TOČKE
+### 6.1. KLJUČNE TOČKE
 
-#### 7.1.1. PLANIRANJE I ISTRAŽIVANJE (OŽUJAK)
+#### 6.1.1. PLANIRANJE I ISTRAŽIVANJE (OŽUJAK)
 
 * **Definiranje ciljeva i zahtjeva igre:** Razvoj jasne vizije igre i definiranje ciljeva koji se žele postići. Sastanak s ključnim interesnim stranama kako bi se definirali osnovni zahtjevi i funkcionalnosti. Dokumentacija koja opisuje osnovne elemente igre, uključujući gameplay, vizualne elemente, zvukove i interakcije. <br>
 * **Istraživanje dostupnih tehnologija:** Pregled postojećih AR tehnologija, poput AR.js i drugih potencijalnih alata za proširenu stvarnost. Analiza kompatibilnosti različitih preglednika i uređaja s ciljem odabira najprikladnijih tehnologija. Procjena potrebnih resursa za integraciju AR tehnologija u web aplikaciju. <br>
 * **Izrada detaljnog plana projekta:** Sastavljanje sveobuhvatnog plana projekta s jasnim vremenskim rokovima i zadacima za svaki član tima. Identifikacija ključnih faza razvoja, uključujući planiranje, razvoj prototipa, implementaciju, testiranje i lansiranje. Izrada procjene potrebnih resursa, uključujući ljude, tehnologiju i financije. <br>
 * **Sastavljanje tima i definiranje uloga:** Formiranje interdisciplinarnog tima koji uključuje programere, dizajnere, zvučne inženjere i marketinške stručnjake. Jasno definiranje uloga i odgovornosti svakog člana tima kako bi se osiguralo učinkovit rad i komunikacija. <br>
 
-#### 7.1.2. RAZVOJ PROTOTIPA (OŽUJAK - TRAVANJ)
+#### 6.1.2. RAZVOJ PROTOTIPA (OŽUJAK - TRAVANJ)
 
 * **Razvoj osnovnog AR modela:** Implementacija osnovnih funkcionalnosti AR aplikacije, uključujući prepoznavanje markera i prikaz 3D modela. Izrada jednostavnog prototipa koji će poslužiti kao osnova za daljnji razvoj. <br>
 * **Implementacija inicijalnih zagonetki:** Razvoj i testiranje prvih zagonetki koje će se koristiti u igri, s fokusom na interaktivnost i izazovnost. Integracija zagonetki s AR modelom kako bi se osigurala kohezivna igra. <br>
 * **Testiranje prototipa:** Provođenje testiranja s manjom grupom korisnika kako bi se prikupile povratne informacije o prototipu. Analiza povratnih informacija i identifikacija područja za poboljšanje. <br>
 * **Iteracija na temelju povratnih informacija:** Provođenje iterativnog procesa poboljšanja prototipa na temelju povratnih informacija korisnika. Implementacija potrebnih promjena i optimizacija kako bi se osiguralo bolje korisničko iskustvo. <br>
 
-#### 7.1.3. RAZVOJ I IMPLEMENTACIJA (TRAVANJ - SVIBANJ)
+#### 6.1.3. RAZVOJ I IMPLEMENTACIJA (TRAVANJ - SVIBANJ)
 
 * **Proširenje prototipa:** Dodavanje novih zagonetki, AR elemenata i interakcija kako bi se proširio prototip. Razvoj svih planiranih funkcionalnosti igre, uključujući sustav za više igrača. <br>
 * **Optimizacija performansi:** Poboljšanje performansi web aplikacije i AR komponenti kako bi se osigurala glatka igra na različitim uređajima. Provođenje testiranja performansi i optimizacija koda kako bi se smanjila latencija i poboljšala stabilnost. <br>
@@ -351,60 +344,60 @@ Plan razvoja igre "Ctrl+Escape: Back to Start" detaljno opisuje ključne faze pr
 * **Integracija zvuka i glazbe:** Dodavanje zvučnih efekata i glazbe kako bi se poboljšalo iskustvo igranja. Testiranje i optimizacija zvučnih elemenata kako bi se osigurala visoka kvaliteta zvuka. <br>
 * **Testiranje na različitim platformama:** Provođenje testiranja na desktop i mobilnim uređajima kako bi se osigurala kompatibilnost. Identifikacija i ispravljanje problema specifičnih za određene platforme. <br>
 
-#### 7.1.4. TESTIRANJE I POLIRANJE (SVIBANJ - LIPANJ)
+#### 6.1.4. TESTIRANJE I POLIRANJE (SVIBANJ - LIPANJ)
 
 * **Beta testiranje:** Lansiranje beta verzije igre i prikupljanje povratnih informacija od korisnika. Provođenje detaljne analize povratnih informacija i identifikacija ključnih problema. <br>
 * **Ispravljanje bugova:** Identifikacija i ispravljanje tehničkih problema i bugova kako bi se osigurala stabilnost igre. Provođenje iterativnog testiranja kako bi se osigurala visoka kvaliteta konačne verzije igre. <br>
 * **Optimizacija korisničkog sučelja:** Poboljšanje korisničkog sučelja i iskustva igranja (UX) kako bi se osigurala intuitivna i ugodna igra. Provođenje testiranja korisničkog sučelja i implementacija potrebnih promjena. <br>
 * **Poliranje grafika i animacija:** Dovršavanje grafičkih elemenata i animacija za konačnu verziju igre. Provođenje testiranja vizualnih elemenata i optimizacija kako bi se osigurala visoka kvaliteta grafike. <br>
 
-#### 7.1.5. LANSIRANJE I PODRŠKA (LIPANJ)
+#### 6.1.5. LANSIRANJE I PODRŠKA (LIPANJ)
 
 * **Postavljanje igre na platforme:** Objavljivanje igre na web stranici, itch.io i drugim odabranim platformama. Osiguravanje da je igra dostupna i lako pristupačna korisnicima na različitim uređajima. <br>
 * **Marketinške aktivnosti:** Provođenje promotivnih kampanja kako bi se povećala vidljivost igre. Korištenje različitih kanala, uključujući društvene mreže, PR članke i influencer marketing. <br>
 * **Tehnička podrška korisnicima:** Pružanje tehničke podrške korisnicima i rješavanje problema nakon lansiranja. Implementacija sustava za praćenje i odgovaranje na povratne informacije korisnika. <br>
 * **Praćenje povratnih informacija:** Prikupljanje povratnih informacija korisnika i izdavanje ažuriranja kako bi se unaprijedila igra. Provođenje kontinuiranog praćenja performansi igre i implementacija potrebnih poboljšanja. <br>
 
-### 7.2. PREGLED PRORAČUNA
+### 6.2. PREGLED PRORAČUNA
 
-#### 7.2.1. TROŠKOVI RAZVOJA
+#### 6.2.1. TROŠKOVI RAZVOJA
 
 * **Tehnološki troškovi:** Troškovi za poslužitelje, razvojne alate i licence za softver. Procjena troškova za nabavku potrebne opreme i softverskih licenci. <br>
 * **Prototipiranje:** Troškovi za ispis markera, razvoj i testiranje prototipa. Procjena troškova materijala i resursa potrebnih za prototipiranje. <br>
 
-#### 7.2.2. TROŠKOVI MARKETINGA
+#### 6.2.2. TROŠKOVI MARKETINGA
 
 * **Promocija na društvenim mrežama:** Troškovi za kampanje na platformama kao što su Facebook, Instagram, X i TikTok. Procjena troškova za izradu i objavljivanje promotivnih sadržaja. <br>
 * **Influencer marketing:** Troškovi suradnje s gaming influencerima i tehnološkim blogerima. Procjena troškova za honorare influencera i troškove organizacije promotivnih događaja. <br>
 * **PR aktivnosti:** Troškovi za PR članke, recenzije i suradnje s medijima. Procjena troškova za izradu i distribuciju PR materijala. <br>
 
-#### 7.2.3. OPERATIVNI TROŠKOVI
+#### 6.2.3. OPERATIVNI TROŠKOVI
 
 * **Hosting i infrastruktura:** Troškovi za održavanje servera i mrežne infrastrukture. Procjena troškova za hosting i mrežne usluge. <br>
 * **Podrška korisnicima:** Troškovi za pružanje tehničke podrške korisnicima. Procjena troškova za tim za podršku i alate za praćenje korisničkih upita. <br>
 
-#### 7.2.4. NEPLANIRANI TROŠKOVI
+#### 6.2.4. NEPLANIRANI TROŠKOVI
 
 * **Rezerva za nepredviđene troškove:** Sredstva za nepredviđene troškove tijekom razvoja ili nakon lansiranja. Procjena rezerve na temelju ukupnog proračuna i potencijalnih rizika. <br>
 
-### 7.3. ANALIZA RIZIKA
+### 6.3. ANALIZA RIZIKA
 
-#### 7.3.1. TEHNIČKI RIZICI
+#### 6.3.1. TEHNIČKI RIZICI
 
 * **Neispravnost AR tehnologije:** Rizik da AR komponenta ne funkcionira ispravno na svim uređajima, što može negativno utjecati na korisničko iskustvo. Plan za ublažavanje je provođenje temeljitog testiranja na različitim uređajima i operativnim sustavima kako bi se identificirali i ispravili potencijalni problemi. <br>
 * **Problemi s kompatibilnošću:** Rizik od problema s različitim preglednicima i operativnim sustavima, što može ograničiti dostupnost igre. Plan za ublažavanje je korištenje standardiziranih tehnologija i alata koji osiguravaju široku kompatibilnost te kontinuirano testiranje. <br>
 
-#### 7.3.2. ORGANIZACIJSKI RIZICI
+#### 6.3.2. ORGANIZACIJSKI RIZICI
 
 * **Nedostatak resursa:** Rizik da tim neće imati dovoljno resursa ili vremena za dovršetak projekta prema planu. Plan za ublažavanje je precizno planiranje resursa i postavljanje realnih rokova, uz kontinuirano praćenje napretka projekta. <br>
 * **Komunikacijski problemi:** Rizik od poteškoća u koordinaciji i komunikaciji unutar tima, što može dovesti do kašnjenja ili nesporazuma. Plan za ublažavanje je implementacija učinkovitih alata za komunikaciju i redoviti sastanci tima kako bi se osiguralo jasno i pravovremeno prenošenje informacija. <br>
 
-#### 7.3.3. TRŽIŠNI RIZICI
+#### 6.3.3. TRŽIŠNI RIZICI
 
 * **Niska prihvaćenost na tržištu:** Rizik da igra neće biti dobro prihvaćena od strane korisnika, što može utjecati na uspjeh projekta. Plan za ublažavanje je provođenje temeljitog istraživanja tržišta i testiranje prototipa kako bi se osiguralo da igra zadovoljava potrebe i očekivanja ciljane publike. <br>
 * **Konkurencija:** Rizik od prisutnosti drugih sličnih igara na tržištu koje mogu umanjiti našu tržišnu prednost. Plan za ublažavanje je razvijanje jedinstvenih i inovativnih elemenata igre koji će je izdvojiti od konkurencije te kontinuirano praćenje tržišnih trendova.
 
-#### 7.3.4. FINANCIJSKI RIZICI
+#### 6.3.4. FINANCIJSKI RIZICI
  
 * **Prekoračenje proračuna:** Rizik da troškovi premaše predviđeni proračun, što može dovesti do financijskih problema. Plan za ublažavanje je detaljno planiranje proračuna i redovito praćenje troškova kako bi se osiguralo da se projekt razvija unutar zadanih financijskih okvira. <br>
 
@@ -412,9 +405,9 @@ Plan razvoja igre "Ctrl+Escape: Back to Start" detaljno opisuje ključne faze pr
 
 
 
-## <br> 8. MARKETING I MONETIZACIJA (Paula Narančić)
+## <br> 7. MARKETING I MONETIZACIJA (Paula Narančić)
 
-### 8.1. MARKETINŠKA STRATEGIJA
+### 7.1. MARKETINŠKA STRATEGIJA
 Naša AR Escape Room igra usmjerena je na različite demografske skupine, uključujući ljubitelje escape room igara, tehnološke entuzijaste i obitelji koje traže interaktivne igre za zajedničko sudjelovanje. Kako bismo dosegli ove korisnike, osmislili smo raznolike promotivne aktivnosti.
 
 Društvene mreže su ključne za dosezanje naše ciljane publike. Planiramo redovito objavljivati sadržaj koji prikazuje jedinstvenost naše igre, uključujući kratke videozapise koji demonstriraju AR iskustvo i interakciju s igrom. Korištenje platformi kao što su Facebook, Instagram, X i TikTok omogućit će nam da dosegnemo široku publiku. Na TikToku ćemo organizirati izazove pod hashtagom #AREscapeChallenge, potičući korisnike da dijele svoje iskustvo igranja.
@@ -427,7 +420,7 @@ PR članci i recenzije na gaming portalima i blogovima pomoći će nam u širenj
 
 Prezentacije na gaming sajmovima i konferencijama omogućit će nam da igru predstavimo širokoj publici uživo. Organizirat ćemo i lokalne evente i AR radionice gdje potencijalni korisnici mogu isprobati igru i dobiti detaljniji uvid u njezine značajke. Ovi događaji također pružaju priliku za umrežavanje s drugim profesionalcima iz industrije i potencijalnim partnerima.
 
-### 8.2. STRATEGIJA MONETIZACIJE
+### 7.2. STRATEGIJA MONETIZACIJE
 
 Naša strategija monetizacije prilagođena je studentskom projektu, s ciljem stvaranja održivog modela prihoda koji je jednostavan za implementaciju i prihvatljiv korisnicima. Igra će biti dostupna za jednokratnu kupnju po cijeni od 4,99 EUR, što će korisnicima omogućiti pristup svim osnovnim sadržajima igre. Ova cijena je pristupačna za širu publiku, posebno za studente. 
 
@@ -443,11 +436,11 @@ Poticat ćemo korisnike koji uživaju u igri da podrže razvoj projekta putem do
 
 Kombinacija ovih monetizacijskih strategija omogućit će nam da ostvarimo prihode potrebne za održavanje i razvoj igre, dok istovremeno nudimo korisnicima pristupačne i fleksibilne opcije.
 
-## <br> 9. DODACI
+## <br> 8. DODACI
 
-### 9.1. REFERENCE
+### 8.1. REFERENCE
 
-### 9.2. IZVORI I LICENCE
+### 8.2. IZVORI I LICENCE
 - "Keypad Door Lock" model (https://www.turbosquid.com/3d-models/cc0-keypad-door-lock-3d-model-2196082)
 - "Victorian Picture Frame" model (https://opengameart.org/content/victorian-picture-frame)
 - "Low Poly Old CRT TV" model (https://opengameart.org/content/low-poly-old-crt-tv)
@@ -462,11 +455,11 @@ Kombinacija ovih monetizacijskih strategija omogućit će nam da ostvarimo priho
 - "Old Terminal" model (https://opengameart.org/content/old-terminal)
 - "Inalambric Phone" model (https://opengameart.org/content/inalambric-phone)
 
-### 9.3. RJEČNIK
+### 8.3. RJEČNIK
 - glTF - Graphics Library Transmission Format
 - PR - Public Relations
 
-### 9.4. DNEVNIK PROMJENA
+### 8.4. DNEVNIK PROMJENA
 - v1.0 (21.5.2024) - Kreirana struktura dokumenta i dodane licence za sve korištene modele unutar projekta. Napisani tekstovi za dijelove 2. Igranje, 2.1. Osnovne mehanike i 2.2. Progresija te dodani novi pojmovi u rječnik.
 - v1.1 (22.5.2024) - Opisani vizuali igre.
 - v1.2 (24.5.2024) - Opisan narativ igre.
